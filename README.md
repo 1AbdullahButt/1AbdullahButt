@@ -14,7 +14,7 @@
 - **I also build AI products myself:** apps you can talk to, an assistant that answers WhatsApp messages, and a tool that reads invoices.
 - **I come from fintech operations**, so I build for real business problems. Before this I made integrations that saved staff hours every workday.
 
-<p align="center"><img src="assets/stats.svg" width="100%" alt="76 fixes merged upstream, 48 open-source projects, 200+ code reviews given, 13 merged at Microsoft"></p>
+<p align="center"><img src="assets/stats.svg" width="100%" alt="78 fixes merged upstream, 49 open-source projects, 200+ code reviews given, 13 merged at Microsoft"></p>
 
 ### How a fix gets made
 
@@ -48,6 +48,26 @@
 | [shaka-project/shaka-player#10937](https://github.com/shaka-project/shaka-player/pull/10937) | Encrypted live video stopped playing once the stream ran long enough |
 
 Also: 7 merged in [microsoft/TokenEconomizer](https://github.com/microsoft/TokenEconomizer/pulls?q=is%3Apr+author%3A1AbdullahButt+is%3Amerged), 6 in [microsoft/SkillOpt](https://github.com/microsoft/SkillOpt/pulls?q=is%3Apr+author%3A1AbdullahButt+is%3Amerged), and [more](https://github.com/search?q=author%3A1AbdullahButt+is%3Apr+is%3Amerged+-user%3A1AbdullahButt&type=pullrequests).
+
+<details>
+<summary><b>Latest merged fixes</b> (updated daily)</summary>
+
+<!-- latest-merged:start -->
+| Merged | Project | Fix |
+|---|---|---|
+| 2026-11-28 | [neuml/txtai#1695](https://github.com/neuml/txtai/pull/1695) | Store falsy and array objects alongside document text |
+| 2026-11-27 | [k2-fsa/sherpa-onnx#4316](https://github.com/k2-fsa/sherpa-onnx/pull/4316) | Fix malformed SRT timestamps in generate-subtitles-doubao.py |
+| 2026-11-26 | [pipecat-ai/pipecat#6999](https://github.com/pipecat-ai/pipecat/pull/6999) | Don't call FunctionFilter's filter on frames it passes through |
+| 2026-11-26 | [collabora/WhisperLive#576](https://github.com/collabora/WhisperLive/pull/576) | fix(client): clear stale partial segment once it is completed |
+| 2026-11-25 | [NVIDIA/ccluster#306](https://github.com/NVIDIA/ccluster/pull/306) | fix(cli): keep the context's tls-server-name in register credentials |
+| 2026-11-25 | [amber-lang/amber#1197](https://github.com/amber-lang/amber/pull/1197) | fix(cast): cast null to an empty array |
+| 2026-11-23 | [bluesky-social/atproto#5843](https://github.com/bluesky-social/atproto/pull/5843) | lex-json: reject non data-model CIDs in strict $link parsing |
+| 2026-11-22 | [embeddings-benchmark/mteb#5978](https://github.com/embeddings-benchmark/mteb/pull/5978) | fix: score the all-positive and all-negative thresholds in pair classification |
+| 2026-11-22 | [neuml/txtai#1644](https://github.com/neuml/txtai/pull/1644) | Use the compression format passed to Archive.save for tar files |
+| 2026-11-20 | [EverMind-AI/EverOS#580](https://github.com/EverMind-AI/EverOS/pull/580) | fix(llm): repair trailing commas; 503 on unusable reply |
+<!-- latest-merged:end -->
+
+</details>
 
 ---
 

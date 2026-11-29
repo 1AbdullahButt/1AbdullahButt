@@ -3,10 +3,13 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/mabdullahbutt/"><b>LinkedIn</b></a> ·
-  <a href="https://github.com/search?q=author%3A1AbdullahButt+is%3Apr+is%3Amerged+-user%3A1AbdullahButt&type=pullrequests"><b>All my merged fixes</b></a> ·
-  <b>Follow me here</b> to see what I fix next
+  <a href="https://abdullahbutt.vercel.app"><img src="https://img.shields.io/badge/Website-abdullahbutt.vercel.app-0969da?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
+  <a href="https://www.linkedin.com/in/mabdullahbutt/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://www.upwork.com/freelancers/~012d3c980359c6c47d"><img src="https://img.shields.io/badge/Upwork-Hire_me-14A800?style=for-the-badge&logo=upwork&logoColor=white" alt="Upwork"></a>
+  <a href="https://github.com/search?q=author%3A1AbdullahButt+is%3Apr+is%3Amerged+-user%3A1AbdullahButt&type=pullrequests"><img src="https://img.shields.io/badge/Merged_fixes-See_all-8250df?style=for-the-badge&logo=github&logoColor=white" alt="All my merged fixes"></a>
 </p>
+
+<p align="center"><b>Follow me here</b> to see what I fix next</p>
 
 ### In plain English
 
@@ -15,6 +18,8 @@
 - **I come from fintech operations**, so I build for real business problems. Before this I made integrations that saved staff hours every workday.
 
 <p align="center"><img src="assets/stats.svg" width="100%" alt="78 fixes merged upstream, 49 open-source projects, 200+ code reviews given, 13 merged at Microsoft"></p>
+
+<p align="center"><img src="assets/activity.svg" width="100%" alt="My GitHub contributions per day over the last 12 weeks"></p>
 
 ### How a fix gets made
 
@@ -85,4 +90,25 @@ Also: 7 merged in [microsoft/TokenEconomizer](https://github.com/microsoft/Token
 
 ---
 
-**Stack:** Python · TypeScript · SQL · React Native/Expo · Next.js · FastAPI · Supabase/Postgres · AWS (Lambda, SQS, DynamoDB) · OpenAI · Groq · n8n · Playwright · GitHub Actions · Claude Code
+### Tech I work with
+
+<table align="center">
+<tr>
+<td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/python/python-original.svg" width="40" height="40" alt="Python"/><br/>Python</td>
+<td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/typescript/typescript-original.svg" width="40" height="40" alt="TypeScript"/><br/>TypeScript</td>
+<td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/go/go-original-wordmark.svg" width="40" height="40" alt="Go"/><br/>Go</td>
+<td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/react/react-original.svg" width="40" height="40" alt="React / Expo"/><br/>React / Expo</td>
+<td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/fastapi/fastapi-original.svg" width="40" height="40" alt="FastAPI"/><br/>FastAPI</td>
+<td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/nodejs/nodejs-original.svg" width="40" height="40" alt="Node.js"/><br/>Node.js</td>
+</tr>
+<tr>
+<td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/postgresql/postgresql-original.svg" width="40" height="40" alt="Postgres"/><br/>Postgres</td>
+<td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/supabase/supabase-original.svg" width="40" height="40" alt="Supabase"/><br/>Supabase</td>
+<td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="40" height="40" alt="AWS"/><br/>AWS</td>
+<td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/docker/docker-original.svg" width="40" height="40" alt="Docker"/><br/>Docker</td>
+<td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/githubactions/githubactions-original.svg" width="40" height="40" alt="Actions"/><br/>Actions</td>
+<td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/playwright/playwright-original.svg" width="40" height="40" alt="Playwright"/><br/>Playwright</td>
+</tr>
+</table>
+
+<p align="center">Plus OpenAI, Groq, Whisper, n8n, Twilio, Next.js and Claude Code</p>

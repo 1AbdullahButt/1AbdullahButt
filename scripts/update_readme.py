@@ -62,7 +62,79 @@ def replace_svg_text(svg, element_id, value):
     return new_svg
 
 
+def contribution_days(weeks=12):
+    """Daily contribution counts for the last `weeks` weeks, oldest first."""
+    query = (
+        '{ user(login: "%s") { contributionsCollection { contributionCalendar '
+        "{ weeks { contributionDays { date contributionCount } } } } } }" % USER
+    )
+    request = urllib.request.Request(
+        "https://api.github.com/graphql",
+        data=json.dumps({"query": query}).encode(),
+        method="POST",
+    )
+    request.add_header("Authorization", f"Bearer {os.environ['GITHUB_TOKEN']}")
+    with urllib.request.urlopen(request, timeout=30) as response:
+        data = json.load(response)
+    calendar = data["data"]["user"]["contributionsCollection"]["contributionCalendar"]
+    days = [day for week in calendar["weeks"] for day in week["contributionDays"]]
+    return days[-weeks * 7 :]
+
+
+def activity_svg(days):
+    width, height = 900, 220
+    left, right, top, bottom = 40, 20, 46, 34
+    plot_w, plot_h = width - left - right, height - top - bottom
+    counts = [day["contributionCount"] for day in days]
+    peak = max(max(counts), 1)
+    step = plot_w / (len(counts) - 1)
+    points = [
+        (left + i * step, top + plot_h - count / peak * plot_h) for i, count in enumerate(counts)
+    ]
+    line = " ".join(f"{x:.1f},{y:.1f}" for x, y in points)
+    area = f"{left},{top + plot_h} {line} {left + plot_w},{top + plot_h}"
+    total = sum(counts)
+    first = days[0]["date"]
+    last = days[-1]["date"]
+    dots = "".join(
+        f'<circle class="dot" cx="{x:.1f}" cy="{y:.1f}" r="3" style="animation-delay:{0.6 + i * 0.012:.2f}s"/>'
+        for i, (x, y) in enumerate(points)
+        if counts[i] == peak
+    )
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-label="{total} contributions in the last 12 weeks, from {first} to {last}">
+  <style>
+    text{{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif}}
+    .card{{fill:#f6f8fa;stroke:#d1d9e0}}.t{{fill:#1f2328}}.m{{fill:#59636e}}.grid{{stroke:#d1d9e0}}
+    .line{{stroke:#0969da}}.area{{fill:#0969da;opacity:.12}}.dot{{fill:#0969da}}
+    @media (prefers-color-scheme:dark){{.card{{fill:#151b23;stroke:#3d444d}}.t{{fill:#f0f6fc}}.m{{fill:#9198a1}}.grid{{stroke:#3d444d}}.line{{stroke:#4493f8}}.area{{fill:#4493f8;opacity:.18}}.dot{{fill:#4493f8}}}}
+    .line{{stroke-dasharray:4000;stroke-dashoffset:4000;animation:draw 2.2s cubic-bezier(.4,0,.2,1) .2s forwards}}
+    @keyframes draw{{to{{stroke-dashoffset:0}}}}
+    .area{{opacity:0;animation:fade 1s ease 1.4s forwards}}
+    @keyframes fade{{to{{opacity:.15}}}}
+    .dot{{opacity:0;animation:pop .4s ease forwards}}
+    @keyframes pop{{to{{opacity:1}}}}
+  </style>
+  <rect class="card" x="1" y="1" width="{width - 2}" height="{height - 2}" rx="14"/>
+  <text class="t" x="{left}" y="30" font-size="17" font-weight="600">{total} contributions in the last 12 weeks</text>
+  <text class="m" x="{width - right}" y="30" font-size="13" text-anchor="end">updated daily</text>
+  <line class="grid" x1="{left}" y1="{top + plot_h}" x2="{left + plot_w}" y2="{top + plot_h}" stroke-width="1"/>
+  <line class="grid" x1="{left}" y1="{top}" x2="{left + plot_w}" y2="{top}" stroke-width="1" stroke-dasharray="3 5"/>
+  <text class="m" x="{left - 8}" y="{top + 4}" font-size="11" text-anchor="end">{peak}</text>
+  <text class="m" x="{left - 8}" y="{top + plot_h + 4}" font-size="11" text-anchor="end">0</text>
+  <polygon class="area" points="{area}"/>
+  <polyline class="line" points="{line}" fill="none" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  {dots}
+  <text class="m" x="{left}" y="{height - 12}" font-size="12">{first}</text>
+  <text class="m" x="{left + plot_w}" y="{height - 12}" font-size="12" text-anchor="end">{last}</text>
+</svg>
+"""
+
+
 def main():
+    (ROOT / "assets" / "activity.svg").write_text(
+        activity_svg(contribution_days()), encoding="utf-8", newline="\n"
+    )
+
     prs = merged_prs()
     if not prs:
         raise SystemExit("search returned no merged PRs; leaving the README alone")

@@ -8,6 +8,7 @@ import json
 import os
 import re
 import urllib.parse
+from datetime import datetime, timezone
 import urllib.request
 from pathlib import Path
 
@@ -20,6 +21,8 @@ LATEST_COUNT = 10
 ROOT = Path(__file__).resolve().parent.parent
 README = ROOT / "README.md"
 STATS = ROOT / "assets" / "stats.svg"
+# The same numbers as data, for the personal website to read when it builds.
+STATS_JSON = ROOT / "assets" / "stats.json"
 
 
 def search(query, page=1, per_page=100):
@@ -131,9 +134,8 @@ def activity_svg(days):
 
 
 def main():
-    (ROOT / "assets" / "activity.svg").write_text(
-        activity_svg(contribution_days()), encoding="utf-8", newline="\n"
-    )
+    days = contribution_days()
+    (ROOT / "assets" / "activity.svg").write_text(activity_svg(days), encoding="utf-8", newline="\n")
 
     prs = merged_prs()
     if not prs:
@@ -167,11 +169,20 @@ def main():
         key=lambda item: (item.get("pull_request") or {}).get("merged_at") or item["closed_at"],
         reverse=True,
     )[:LATEST_COUNT]
+    latest_merged = [
+        {
+            "merged_at": ((item.get("pull_request") or {}).get("merged_at") or item["closed_at"])[:10],
+            "repo": repo_of(item),
+            "number": item["number"],
+            "title": item["title"].strip(),
+            "url": item["html_url"],
+        }
+        for item in latest
+    ]
     lines = ["| Merged | Project | Fix |", "|---|---|---|"]
-    for item in latest:
-        merged_at = ((item.get("pull_request") or {}).get("merged_at") or item["closed_at"])[:10]
-        title = item["title"].replace("|", "\\|").strip()
-        lines.append(f"| {merged_at} | [{repo_of(item)}#{item['number']}]({item['html_url']}) | {title} |")
+    for pr in latest_merged:
+        title = pr["title"].replace("|", "\\|")
+        lines.append(f"| {pr['merged_at']} | [{pr['repo']}#{pr['number']}]({pr['url']}) | {title} |")
 
     readme = README.read_text(encoding="utf-8")
     readme, n = re.subn(
@@ -190,6 +201,21 @@ def main():
         count=1,
     )
     README.write_text(readme, encoding="utf-8", newline="\n")
+
+    data = {
+        "updated": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+        "merged_prs": len(prs),
+        "projects": projects,
+        "reviews": stats["reviews"],
+        "reviews_count": reviews,
+        "microsoft": microsoft,
+        "latest_merged": latest_merged,
+        "contributions": {
+            "total": sum(day["contributionCount"] for day in days),
+            "days": [{"date": day["date"], "count": day["contributionCount"]} for day in days],
+        },
+    }
+    STATS_JSON.write_text(json.dumps(data, indent=2) + "\n", encoding="utf-8", newline="\n")
     print(stats)
 
 

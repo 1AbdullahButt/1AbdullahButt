@@ -28,6 +28,16 @@ jobs:
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add README.md assets/stats.svg assets/activity.svg
+          git add README.md assets/stats.svg assets/activity.svg assets/stats.json
           git commit -m "Update README numbers and latest merged fixes"
           git push
+      - name: Rebuild the website with the new numbers
+        env:
+          VERCEL_DEPLOY_HOOK: ${{ secrets.VERCEL_DEPLOY_HOOK }}
+        run: |
+          if [ -z "$VERCEL_DEPLOY_HOOK" ]; then
+            echo "No VERCEL_DEPLOY_HOOK secret; skipping"
+            exit 0
+          fi
+          curl -fsS -X POST "$VERCEL_DEPLOY_HOOK" > /dev/null
+          echo "Website rebuild started"

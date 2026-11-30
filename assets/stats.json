@@ -1,0 +1,421 @@
+{
+  "updated": "2026-11-30T19:17:33+00:00",
+  "merged_prs": 81,
+  "projects": 52,
+  "reviews": "200+",
+  "reviews_count": 241,
+  "microsoft": 13,
+  "latest_merged": [
+    {
+      "merged_at": "2026-11-30",
+      "repo": "flyteorg/flytekit",
+      "number": 3486,
+      "title": "Leave computed fields out of serialized pydantic models",
+      "url": "https://github.com/flyteorg/flytekit/pull/3486"
+    },
+    {
+      "merged_at": "2026-11-30",
+      "repo": "lancedb/lancedb",
+      "number": 5196,
+      "title": "fix(nodejs): send Lance time units when altering timestamp or duration columns",
+      "url": "https://github.com/lancedb/lancedb/pull/5196"
+    },
+    {
+      "merged_at": "2026-11-29",
+      "repo": "superradcompany/microsandbox",
+      "number": 2036,
+      "title": "fix(agentd): don't open an existing file bind target for writing",
+      "url": "https://github.com/superradcompany/microsandbox/pull/2036"
+    },
+    {
+      "merged_at": "2026-11-28",
+      "repo": "neuml/txtai",
+      "number": 1695,
+      "title": "Store falsy and array objects alongside document text",
+      "url": "https://github.com/neuml/txtai/pull/1695"
+    },
+    {
+      "merged_at": "2026-11-27",
+      "repo": "k2-fsa/sherpa-onnx",
+      "number": 4316,
+      "title": "Fix malformed SRT timestamps in generate-subtitles-doubao.py",
+      "url": "https://github.com/k2-fsa/sherpa-onnx/pull/4316"
+    },
+    {
+      "merged_at": "2026-11-26",
+      "repo": "pipecat-ai/pipecat",
+      "number": 6999,
+      "title": "Don't call FunctionFilter's filter on frames it passes through",
+      "url": "https://github.com/pipecat-ai/pipecat/pull/6999"
+    },
+    {
+      "merged_at": "2026-11-26",
+      "repo": "collabora/WhisperLive",
+      "number": 576,
+      "title": "fix(client): clear stale partial segment once it is completed",
+      "url": "https://github.com/collabora/WhisperLive/pull/576"
+    },
+    {
+      "merged_at": "2026-11-25",
+      "repo": "NVIDIA/ccluster",
+      "number": 306,
+      "title": "fix(cli): keep the context's tls-server-name in register credentials",
+      "url": "https://github.com/NVIDIA/ccluster/pull/306"
+    },
+    {
+      "merged_at": "2026-11-25",
+      "repo": "amber-lang/amber",
+      "number": 1197,
+      "title": "fix(cast): cast null to an empty array",
+      "url": "https://github.com/amber-lang/amber/pull/1197"
+    },
+    {
+      "merged_at": "2026-11-23",
+      "repo": "bluesky-social/atproto",
+      "number": 5843,
+      "title": "lex-json: reject non data-model CIDs in strict $link parsing",
+      "url": "https://github.com/bluesky-social/atproto/pull/5843"
+    }
+  ],
+  "contributions": {
+    "total": 993,
+    "days": [
+      {
+        "date": "2026-09-09",
+        "count": 0
+      },
+      {
+        "date": "2026-09-10",
+        "count": 0
+      },
+      {
+        "date": "2026-09-11",
+        "count": 0
+      },
+      {
+        "date": "2026-09-12",
+        "count": 0
+      },
+      {
+        "date": "2026-09-13",
+        "count": 0
+      },
+      {
+        "date": "2026-09-14",
+        "count": 0
+      },
+      {
+        "date": "2026-09-15",
+        "count": 0
+      },
+      {
+        "date": "2026-09-16",
+        "count": 0
+      },
+      {
+        "date": "2026-09-17",
+        "count": 0
+      },
+      {
+        "date": "2026-09-18",
+        "count": 0
+      },
+      {
+        "date": "2026-09-19",
+        "count": 0
+      },
+      {
+        "date": "2026-09-20",
+        "count": 0
+      },
+      {
+        "date": "2026-09-21",
+        "count": 0
+      },
+      {
+        "date": "2026-09-22",
+        "count": 0
+      },
+      {
+        "date": "2026-09-23",
+        "count": 0
+      },
+      {
+        "date": "2026-09-24",
+        "count": 0
+      },
+      {
+        "date": "2026-09-25",
+        "count": 0
+      },
+      {
+        "date": "2026-09-26",
+        "count": 0
+      },
+      {
+        "date": "2026-09-27",
+        "count": 0
+      },
+      {
+        "date": "2026-09-28",
+        "count": 0
+      },
+      {
+        "date": "2026-09-29",
+        "count": 0
+      },
+      {
+        "date": "2026-09-30",
+        "count": 0
+      },
+      {
+        "date": "2026-10-01",
+        "count": 0
+      },
+      {
+        "date": "2026-10-02",
+        "count": 0
+      },
+      {
+        "date": "2026-10-03",
+        "count": 0
+      },
+      {
+        "date": "2026-10-04",
+        "count": 0
+      },
+      {
+        "date": "2026-10-05",
+        "count": 0
+      },
+      {
+        "date": "2026-10-06",
+        "count": 0
+      },
+      {
+        "date": "2026-10-07",
+        "count": 0
+      },
+      {
+        "date": "2026-10-08",
+        "count": 0
+      },
+      {
+        "date": "2026-10-09",
+        "count": 0
+      },
+      {
+        "date": "2026-10-10",
+        "count": 0
+      },
+      {
+        "date": "2026-10-11",
+        "count": 0
+      },
+      {
+        "date": "2026-10-12",
+        "count": 0
+      },
+      {
+        "date": "2026-10-13",
+        "count": 0
+      },
+      {
+        "date": "2026-10-14",
+        "count": 0
+      },
+      {
+        "date": "2026-10-15",
+        "count": 0
+      },
+      {
+        "date": "2026-10-16",
+        "count": 0
+      },
+      {
+        "date": "2026-10-17",
+        "count": 0
+      },
+      {
+        "date": "2026-10-18",
+        "count": 0
+      },
+      {
+        "date": "2026-10-19",
+        "count": 0
+      },
+      {
+        "date": "2026-10-20",
+        "count": 0
+      },
+      {
+        "date": "2026-10-21",
+        "count": 0
+      },
+      {
+        "date": "2026-10-22",
+        "count": 3
+      },
+      {
+        "date": "2026-10-23",
+        "count": 0
+      },
+      {
+        "date": "2026-10-24",
+        "count": 49
+      },
+      {
+        "date": "2026-10-25",
+        "count": 4
+      },
+      {
+        "date": "2026-10-26",
+        "count": 0
+      },
+      {
+        "date": "2026-10-27",
+        "count": 1
+      },
+      {
+        "date": "2026-10-28",
+        "count": 1
+      },
+      {
+        "date": "2026-10-29",
+        "count": 0
+      },
+      {
+        "date": "2026-10-30",
+        "count": 0
+      },
+      {
+        "date": "2026-10-31",
+        "count": 40
+      },
+      {
+        "date": "2026-11-01",
+        "count": 20
+      },
+      {
+        "date": "2026-11-02",
+        "count": 58
+      },
+      {
+        "date": "2026-11-03",
+        "count": 19
+      },
+      {
+        "date": "2026-11-04",
+        "count": 10
+      },
+      {
+        "date": "2026-11-05",
+        "count": 1
+      },
+      {
+        "date": "2026-11-06",
+        "count": 0
+      },
+      {
+        "date": "2026-11-07",
+        "count": 31
+      },
+      {
+        "date": "2026-11-08",
+        "count": 92
+      },
+      {
+        "date": "2026-11-09",
+        "count": 64
+      },
+      {
+        "date": "2026-11-10",
+        "count": 36
+      },
+      {
+        "date": "2026-11-11",
+        "count": 29
+      },
+      {
+        "date": "2026-11-12",
+        "count": 59
+      },
+      {
+        "date": "2026-11-13",
+        "count": 53
+      },
+      {
+        "date": "2026-11-14",
+        "count": 27
+      },
+      {
+        "date": "2026-11-15",
+        "count": 18
+      },
+      {
+        "date": "2026-11-16",
+        "count": 31
+      },
+      {
+        "date": "2026-11-17",
+        "count": 21
+      },
+      {
+        "date": "2026-11-18",
+        "count": 35
+      },
+      {
+        "date": "2026-11-19",
+        "count": 7
+      },
+      {
+        "date": "2026-11-20",
+        "count": 22
+      },
+      {
+        "date": "2026-11-21",
+        "count": 39
+      },
+      {
+        "date": "2026-11-22",
+        "count": 13
+      },
+      {
+        "date": "2026-11-23",
+        "count": 53
+      },
+      {
+        "date": "2026-11-24",
+        "count": 34
+      },
+      {
+        "date": "2026-11-25",
+        "count": 31
+      },
+      {
+        "date": "2026-11-26",
+        "count": 8
+      },
+      {
+        "date": "2026-11-27",
+        "count": 37
+      },
+      {
+        "date": "2026-11-28",
+        "count": 21
+      },
+      {
+        "date": "2026-11-29",
+        "count": 18
+      },
+      {
+        "date": "2026-11-30",
+        "count": 8
+      },
+      {
+        "date": "2026-12-01",
+        "count": 0
+      }
+    ]
+  }
+}

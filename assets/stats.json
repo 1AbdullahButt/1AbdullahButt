@@ -1,11 +1,25 @@
 {
-  "updated": "2026-11-30T19:29:43+00:00",
-  "merged_prs": 81,
-  "projects": 52,
+  "updated": "2026-12-01T20:57:07+00:00",
+  "merged_prs": 83,
+  "projects": 54,
   "reviews": "200+",
-  "reviews_count": 241,
+  "reviews_count": 245,
   "microsoft": 13,
   "latest_merged": [
+    {
+      "merged_at": "2026-11-30",
+      "repo": "idiap/coqui-ai-TTS",
+      "number": 610,
+      "title": "fix(text): read one-digit currency fractions as tens of cents",
+      "url": "https://github.com/idiap/coqui-ai-TTS/pull/610"
+    },
+    {
+      "merged_at": "2026-11-30",
+      "repo": "OHF-Voice/hassil",
+      "number": 327,
+      "title": "Treat wildcard lists defined in a data block as wildcards",
+      "url": "https://github.com/OHF-Voice/hassil/pull/327"
+    },
     {
       "merged_at": "2026-11-30",
       "repo": "flyteorg/flytekit",
@@ -61,29 +75,11 @@
       "number": 306,
       "title": "fix(cli): keep the context's tls-server-name in register credentials",
       "url": "https://github.com/NVIDIA/ccluster/pull/306"
-    },
-    {
-      "merged_at": "2026-11-25",
-      "repo": "amber-lang/amber",
-      "number": 1197,
-      "title": "fix(cast): cast null to an empty array",
-      "url": "https://github.com/amber-lang/amber/pull/1197"
-    },
-    {
-      "merged_at": "2026-11-23",
-      "repo": "bluesky-social/atproto",
-      "number": 5843,
-      "title": "lex-json: reject non data-model CIDs in strict $link parsing",
-      "url": "https://github.com/bluesky-social/atproto/pull/5843"
     }
   ],
   "contributions": {
-    "total": 993,
+    "total": 1007,
     "days": [
-      {
-        "date": "2026-09-08",
-        "count": 0
-      },
       {
         "date": "2026-09-09",
         "count": 0
@@ -322,7 +318,7 @@
       },
       {
         "date": "2026-11-07",
-        "count": 61
+        "count": 59
       },
       {
         "date": "2026-11-08",
@@ -366,7 +362,7 @@
       },
       {
         "date": "2026-11-18",
-        "count": 27
+        "count": 28
       },
       {
         "date": "2026-11-19",
@@ -415,6 +411,10 @@
       {
         "date": "2026-11-30",
         "count": 8
+      },
+      {
+        "date": "2026-12-01",
+        "count": 15
       }
     ]
   }

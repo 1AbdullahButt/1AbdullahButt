@@ -17,7 +17,7 @@
 - **I also build AI products myself:** apps you can talk to, an assistant that answers WhatsApp messages, and a tool that reads invoices.
 - **I come from fintech operations**, so I build for real business problems. Before this I made integrations that saved staff hours every workday.
 
-<p align="center"><img src="assets/stats.svg" width="100%" alt="81 fixes merged upstream, 52 open-source projects, 200+ code reviews given, 13 merged at Microsoft"></p>
+<p align="center"><img src="assets/stats.svg" width="100%" alt="83 fixes merged upstream, 54 open-source projects, 200+ code reviews given, 13 merged at Microsoft"></p>
 
 <p align="center"><img src="assets/activity.svg" width="100%" alt="My GitHub contributions per day over the last 12 weeks"></p>
 
@@ -60,6 +60,8 @@ Also: 7 merged in [microsoft/TokenEconomizer](https://github.com/microsoft/Token
 <!-- latest-merged:start -->
 | Merged | Project | Fix |
 |---|---|---|
+| 2026-11-30 | [idiap/coqui-ai-TTS#610](https://github.com/idiap/coqui-ai-TTS/pull/610) | fix(text): read one-digit currency fractions as tens of cents |
+| 2026-11-30 | [OHF-Voice/hassil#327](https://github.com/OHF-Voice/hassil/pull/327) | Treat wildcard lists defined in a data block as wildcards |
 | 2026-11-30 | [flyteorg/flytekit#3486](https://github.com/flyteorg/flytekit/pull/3486) | Leave computed fields out of serialized pydantic models |
 | 2026-11-30 | [lancedb/lancedb#5196](https://github.com/lancedb/lancedb/pull/5196) | fix(nodejs): send Lance time units when altering timestamp or duration columns |
 | 2026-11-29 | [superradcompany/microsandbox#2036](https://github.com/superradcompany/microsandbox/pull/2036) | fix(agentd): don't open an existing file bind target for writing |
@@ -68,8 +70,6 @@ Also: 7 merged in [microsoft/TokenEconomizer](https://github.com/microsoft/Token
 | 2026-11-26 | [pipecat-ai/pipecat#6999](https://github.com/pipecat-ai/pipecat/pull/6999) | Don't call FunctionFilter's filter on frames it passes through |
 | 2026-11-26 | [collabora/WhisperLive#576](https://github.com/collabora/WhisperLive/pull/576) | fix(client): clear stale partial segment once it is completed |
 | 2026-11-25 | [NVIDIA/ccluster#306](https://github.com/NVIDIA/ccluster/pull/306) | fix(cli): keep the context's tls-server-name in register credentials |
-| 2026-11-25 | [amber-lang/amber#1197](https://github.com/amber-lang/amber/pull/1197) | fix(cast): cast null to an empty array |
-| 2026-11-23 | [bluesky-social/atproto#5843](https://github.com/bluesky-social/atproto/pull/5843) | lex-json: reject non data-model CIDs in strict $link parsing |
 <!-- latest-merged:end -->
 
 </details>

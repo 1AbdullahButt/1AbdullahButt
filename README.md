@@ -17,7 +17,7 @@
 - **I also build AI products myself:** apps you can talk to, an assistant that answers WhatsApp messages, and a tool that reads invoices.
 - **I come from fintech operations**, so I build for real business problems. Before this I made integrations that saved staff hours every workday.
 
-<p align="center"><img src="assets/stats.svg" width="100%" alt="83 fixes merged upstream, 54 open-source projects, 200+ code reviews given, 13 merged at Microsoft"></p>
+<p align="center"><img src="assets/stats.svg" width="100%" alt="84 fixes merged upstream, 55 open-source projects, 200+ code reviews given, 13 merged at Microsoft"></p>
 
 <p align="center"><img src="assets/activity.svg" width="100%" alt="My GitHub contributions per day over the last 12 weeks"></p>
 
@@ -60,6 +60,7 @@ Also: 7 merged in [microsoft/TokenEconomizer](https://github.com/microsoft/Token
 <!-- latest-merged:start -->
 | Merged | Project | Fix |
 |---|---|---|
+| 2026-12-01 | [googleapis/mcp-toolbox#4575](https://github.com/googleapis/mcp-toolbox/pull/4575) | fix(server): don't close stdio read channels while the reader can still send |
 | 2026-11-30 | [idiap/coqui-ai-TTS#610](https://github.com/idiap/coqui-ai-TTS/pull/610) | fix(text): read one-digit currency fractions as tens of cents |
 | 2026-11-30 | [OHF-Voice/hassil#327](https://github.com/OHF-Voice/hassil/pull/327) | Treat wildcard lists defined in a data block as wildcards |
 | 2026-11-30 | [flyteorg/flytekit#3486](https://github.com/flyteorg/flytekit/pull/3486) | Leave computed fields out of serialized pydantic models |
@@ -69,7 +70,6 @@ Also: 7 merged in [microsoft/TokenEconomizer](https://github.com/microsoft/Token
 | 2026-11-27 | [k2-fsa/sherpa-onnx#4316](https://github.com/k2-fsa/sherpa-onnx/pull/4316) | Fix malformed SRT timestamps in generate-subtitles-doubao.py |
 | 2026-11-26 | [pipecat-ai/pipecat#6999](https://github.com/pipecat-ai/pipecat/pull/6999) | Don't call FunctionFilter's filter on frames it passes through |
 | 2026-11-26 | [collabora/WhisperLive#576](https://github.com/collabora/WhisperLive/pull/576) | fix(client): clear stale partial segment once it is completed |
-| 2026-11-25 | [NVIDIA/ccluster#306](https://github.com/NVIDIA/ccluster/pull/306) | fix(cli): keep the context's tls-server-name in register credentials |
 <!-- latest-merged:end -->
 
 </details>

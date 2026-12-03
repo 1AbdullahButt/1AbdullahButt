@@ -1,11 +1,18 @@
 {
-  "updated": "2026-12-01T20:57:07+00:00",
-  "merged_prs": 83,
-  "projects": 54,
+  "updated": "2026-12-03T02:06:19+00:00",
+  "merged_prs": 84,
+  "projects": 55,
   "reviews": "200+",
   "reviews_count": 245,
   "microsoft": 13,
   "latest_merged": [
+    {
+      "merged_at": "2026-12-01",
+      "repo": "googleapis/mcp-toolbox",
+      "number": 4575,
+      "title": "fix(server): don't close stdio read channels while the reader can still send",
+      "url": "https://github.com/googleapis/mcp-toolbox/pull/4575"
+    },
     {
       "merged_at": "2026-11-30",
       "repo": "idiap/coqui-ai-TTS",
@@ -68,26 +75,11 @@
       "number": 576,
       "title": "fix(client): clear stale partial segment once it is completed",
       "url": "https://github.com/collabora/WhisperLive/pull/576"
-    },
-    {
-      "merged_at": "2026-11-25",
-      "repo": "NVIDIA/ccluster",
-      "number": 306,
-      "title": "fix(cli): keep the context's tls-server-name in register credentials",
-      "url": "https://github.com/NVIDIA/ccluster/pull/306"
     }
   ],
   "contributions": {
-    "total": 1007,
+    "total": 1009,
     "days": [
-      {
-        "date": "2026-09-09",
-        "count": 0
-      },
-      {
-        "date": "2026-09-10",
-        "count": 0
-      },
       {
         "date": "2026-09-11",
         "count": 0
@@ -415,6 +407,14 @@
       {
         "date": "2026-12-01",
         "count": 15
+      },
+      {
+        "date": "2026-12-02",
+        "count": 2
+      },
+      {
+        "date": "2026-12-03",
+        "count": 0
       }
     ]
   }

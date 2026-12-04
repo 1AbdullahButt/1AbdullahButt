@@ -1,11 +1,32 @@
 {
-  "updated": "2026-12-03T02:06:19+00:00",
-  "merged_prs": 84,
-  "projects": 55,
-  "reviews": "200+",
-  "reviews_count": 245,
+  "updated": "2026-12-04T04:10:27+00:00",
+  "merged_prs": 87,
+  "projects": 58,
+  "reviews": "250+",
+  "reviews_count": 256,
   "microsoft": 13,
   "latest_merged": [
+    {
+      "merged_at": "2026-12-03",
+      "repo": "awslabs/elasticache-integration-client",
+      "number": 289,
+      "title": "fix(python): reject a bulk string whose CRLF terminator is missing",
+      "url": "https://github.com/awslabs/elasticache-integration-client/pull/289"
+    },
+    {
+      "merged_at": "2026-12-03",
+      "repo": "OHF-Voice/piper1-gpl",
+      "number": 387,
+      "title": "Keep phoneme alignments when a phoneme is missing from the id map",
+      "url": "https://github.com/OHF-Voice/piper1-gpl/pull/387"
+    },
+    {
+      "merged_at": "2026-12-03",
+      "repo": "Arize-ai/openinference",
+      "number": 4479,
+      "title": "fix(litellm): handle image_url given as a plain string",
+      "url": "https://github.com/Arize-ai/openinference/pull/4479"
+    },
     {
       "merged_at": "2026-12-01",
       "repo": "googleapis/mcp-toolbox",
@@ -54,36 +75,11 @@
       "number": 1695,
       "title": "Store falsy and array objects alongside document text",
       "url": "https://github.com/neuml/txtai/pull/1695"
-    },
-    {
-      "merged_at": "2026-11-27",
-      "repo": "k2-fsa/sherpa-onnx",
-      "number": 4316,
-      "title": "Fix malformed SRT timestamps in generate-subtitles-doubao.py",
-      "url": "https://github.com/k2-fsa/sherpa-onnx/pull/4316"
-    },
-    {
-      "merged_at": "2026-11-26",
-      "repo": "pipecat-ai/pipecat",
-      "number": 6999,
-      "title": "Don't call FunctionFilter's filter on frames it passes through",
-      "url": "https://github.com/pipecat-ai/pipecat/pull/6999"
-    },
-    {
-      "merged_at": "2026-11-26",
-      "repo": "collabora/WhisperLive",
-      "number": 576,
-      "title": "fix(client): clear stale partial segment once it is completed",
-      "url": "https://github.com/collabora/WhisperLive/pull/576"
     }
   ],
   "contributions": {
-    "total": 1009,
+    "total": 1031,
     "days": [
-      {
-        "date": "2026-09-11",
-        "count": 0
-      },
       {
         "date": "2026-09-12",
         "count": 0
@@ -310,7 +306,7 @@
       },
       {
         "date": "2026-11-07",
-        "count": 59
+        "count": 53
       },
       {
         "date": "2026-11-08",
@@ -382,7 +378,7 @@
       },
       {
         "date": "2026-11-25",
-        "count": 32
+        "count": 33
       },
       {
         "date": "2026-11-26",
@@ -410,11 +406,15 @@
       },
       {
         "date": "2026-12-02",
-        "count": 2
+        "count": 3
       },
       {
         "date": "2026-12-03",
-        "count": 0
+        "count": 24
+      },
+      {
+        "date": "2026-12-04",
+        "count": 2
       }
     ]
   }

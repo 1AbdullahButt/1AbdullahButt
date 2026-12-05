@@ -17,7 +17,7 @@
 - **I also build AI products myself:** apps you can talk to, an assistant that answers WhatsApp messages, and a tool that reads invoices.
 - **I come from fintech operations**, so I build for real business problems. Before this I made integrations that saved staff hours every workday.
 
-<p align="center"><img src="assets/stats.svg" width="100%" alt="87 fixes merged upstream, 58 open-source projects, 250+ code reviews given, 13 merged at Microsoft"></p>
+<p align="center"><img src="assets/stats.svg" width="100%" alt="92 fixes merged upstream, 63 open-source projects, 250+ code reviews given, 13 merged at Microsoft"></p>
 
 <p align="center"><img src="assets/activity.svg" width="100%" alt="My GitHub contributions per day over the last 12 weeks"></p>
 
@@ -60,16 +60,16 @@ Also: 7 merged in [microsoft/TokenEconomizer](https://github.com/microsoft/Token
 <!-- latest-merged:start -->
 | Merged | Project | Fix |
 |---|---|---|
+| 2026-12-04 | [confident-ai/deepeval#3748](https://github.com/confident-ai/deepeval/pull/3748) | fix(classifiers): detect "no X" absence labels for classifier names ending in "ss" |
+| 2026-12-04 | [comet-ml/opik#9758](https://github.com/comet-ml/opik/pull/9758) | [issue-9757] [SDK] fix: keep booleans and numbers distinct in scan select() equality |
+| 2026-12-04 | [deepset-ai/haystack#13752](https://github.com/deepset-ai/haystack/pull/13752) | fix: keep statements that share a line in one PythonCodeSplitter chunk |
+| 2026-12-04 | [katspaugh/wavesurfer.js#4459](https://github.com/katspaugh/wavesurfer.js/pull/4459) | fix(Renderer): keep an explicit barGap of 0 |
+| 2026-12-04 | [webpro-nl/knip#2506](https://github.com/webpro-nl/knip/pull/2506) | Ignore `//` line comments in the Less and Stylus compilers |
 | 2026-12-03 | [awslabs/elasticache-integration-client#289](https://github.com/awslabs/elasticache-integration-client/pull/289) | fix(python): reject a bulk string whose CRLF terminator is missing |
 | 2026-12-03 | [OHF-Voice/piper1-gpl#387](https://github.com/OHF-Voice/piper1-gpl/pull/387) | Keep phoneme alignments when a phoneme is missing from the id map |
 | 2026-12-03 | [Arize-ai/openinference#4479](https://github.com/Arize-ai/openinference/pull/4479) | fix(litellm): handle image_url given as a plain string |
 | 2026-12-01 | [googleapis/mcp-toolbox#4575](https://github.com/googleapis/mcp-toolbox/pull/4575) | fix(server): don't close stdio read channels while the reader can still send |
 | 2026-11-30 | [idiap/coqui-ai-TTS#610](https://github.com/idiap/coqui-ai-TTS/pull/610) | fix(text): read one-digit currency fractions as tens of cents |
-| 2026-11-30 | [OHF-Voice/hassil#327](https://github.com/OHF-Voice/hassil/pull/327) | Treat wildcard lists defined in a data block as wildcards |
-| 2026-11-30 | [flyteorg/flytekit#3486](https://github.com/flyteorg/flytekit/pull/3486) | Leave computed fields out of serialized pydantic models |
-| 2026-11-30 | [lancedb/lancedb#5196](https://github.com/lancedb/lancedb/pull/5196) | fix(nodejs): send Lance time units when altering timestamp or duration columns |
-| 2026-11-29 | [superradcompany/microsandbox#2036](https://github.com/superradcompany/microsandbox/pull/2036) | fix(agentd): don't open an existing file bind target for writing |
-| 2026-11-28 | [neuml/txtai#1695](https://github.com/neuml/txtai/pull/1695) | Store falsy and array objects alongside document text |
 <!-- latest-merged:end -->
 
 </details>

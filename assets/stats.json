@@ -1,11 +1,46 @@
 {
-  "updated": "2026-12-04T04:10:27+00:00",
-  "merged_prs": 87,
-  "projects": 58,
+  "updated": "2026-12-05T11:51:08+00:00",
+  "merged_prs": 92,
+  "projects": 63,
   "reviews": "250+",
-  "reviews_count": 256,
+  "reviews_count": 262,
   "microsoft": 13,
   "latest_merged": [
+    {
+      "merged_at": "2026-12-04",
+      "repo": "confident-ai/deepeval",
+      "number": 3748,
+      "title": "fix(classifiers): detect \"no X\" absence labels for classifier names ending in \"ss\"",
+      "url": "https://github.com/confident-ai/deepeval/pull/3748"
+    },
+    {
+      "merged_at": "2026-12-04",
+      "repo": "comet-ml/opik",
+      "number": 9758,
+      "title": "[issue-9757] [SDK] fix: keep booleans and numbers distinct in scan select() equality",
+      "url": "https://github.com/comet-ml/opik/pull/9758"
+    },
+    {
+      "merged_at": "2026-12-04",
+      "repo": "deepset-ai/haystack",
+      "number": 13752,
+      "title": "fix: keep statements that share a line in one PythonCodeSplitter chunk",
+      "url": "https://github.com/deepset-ai/haystack/pull/13752"
+    },
+    {
+      "merged_at": "2026-12-04",
+      "repo": "katspaugh/wavesurfer.js",
+      "number": 4459,
+      "title": "fix(Renderer): keep an explicit barGap of 0",
+      "url": "https://github.com/katspaugh/wavesurfer.js/pull/4459"
+    },
+    {
+      "merged_at": "2026-12-04",
+      "repo": "webpro-nl/knip",
+      "number": 2506,
+      "title": "Ignore `//` line comments in the Less and Stylus compilers",
+      "url": "https://github.com/webpro-nl/knip/pull/2506"
+    },
     {
       "merged_at": "2026-12-03",
       "repo": "awslabs/elasticache-integration-client",
@@ -40,50 +75,11 @@
       "number": 610,
       "title": "fix(text): read one-digit currency fractions as tens of cents",
       "url": "https://github.com/idiap/coqui-ai-TTS/pull/610"
-    },
-    {
-      "merged_at": "2026-11-30",
-      "repo": "OHF-Voice/hassil",
-      "number": 327,
-      "title": "Treat wildcard lists defined in a data block as wildcards",
-      "url": "https://github.com/OHF-Voice/hassil/pull/327"
-    },
-    {
-      "merged_at": "2026-11-30",
-      "repo": "flyteorg/flytekit",
-      "number": 3486,
-      "title": "Leave computed fields out of serialized pydantic models",
-      "url": "https://github.com/flyteorg/flytekit/pull/3486"
-    },
-    {
-      "merged_at": "2026-11-30",
-      "repo": "lancedb/lancedb",
-      "number": 5196,
-      "title": "fix(nodejs): send Lance time units when altering timestamp or duration columns",
-      "url": "https://github.com/lancedb/lancedb/pull/5196"
-    },
-    {
-      "merged_at": "2026-11-29",
-      "repo": "superradcompany/microsandbox",
-      "number": 2036,
-      "title": "fix(agentd): don't open an existing file bind target for writing",
-      "url": "https://github.com/superradcompany/microsandbox/pull/2036"
-    },
-    {
-      "merged_at": "2026-11-28",
-      "repo": "neuml/txtai",
-      "number": 1695,
-      "title": "Store falsy and array objects alongside document text",
-      "url": "https://github.com/neuml/txtai/pull/1695"
     }
   ],
   "contributions": {
-    "total": 1031,
+    "total": 1049,
     "days": [
-      {
-        "date": "2026-09-12",
-        "count": 0
-      },
       {
         "date": "2026-09-13",
         "count": 0
@@ -306,7 +302,7 @@
       },
       {
         "date": "2026-11-07",
-        "count": 53
+        "count": 49
       },
       {
         "date": "2026-11-08",
@@ -374,7 +370,7 @@
       },
       {
         "date": "2026-11-24",
-        "count": 34
+        "count": 36
       },
       {
         "date": "2026-11-25",
@@ -414,7 +410,11 @@
       },
       {
         "date": "2026-12-04",
-        "count": 2
+        "count": 8
+      },
+      {
+        "date": "2026-12-05",
+        "count": 14
       }
     ]
   }

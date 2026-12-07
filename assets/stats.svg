@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="140" viewBox="0 0 900 140" role="img" aria-label="93 fixes merged upstream, 64 open-source projects, 250+ code reviews given, 13 merged at Microsoft">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="140" viewBox="0 0 900 140" role="img" aria-label="95 fixes merged upstream, 66 open-source projects, 250+ code reviews given, 13 merged at Microsoft">
   <style>
     text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif}
     .c{fill:#f6f8fa;stroke:#d1d9e0}.n{fill:#1f2328}.l{fill:#59636e}.b{fill:#0969da}.track{fill:#d1d9e0}
@@ -10,13 +10,13 @@
   </style>
   <g class="card" style="animation-delay:.1s">
     <rect class="c" x="2" y="10" width="208" height="120" rx="14"/>
-    <text id="prs" class="n" x="24" y="68" font-size="44" font-weight="700">93</text>
+    <text id="prs" class="n" x="24" y="68" font-size="44" font-weight="700">95</text>
     <text class="l" x="24" y="96" font-size="15">fixes merged upstream</text>
     <rect class="track" x="24" y="110" width="164" height="4" rx="2"/><rect class="b bar" style="animation-delay:.5s" x="24" y="110" width="164" height="4" rx="2"/>
   </g>
   <g class="card" style="animation-delay:.25s">
     <rect class="c" x="232" y="10" width="208" height="120" rx="14"/>
-    <text id="projects" class="n" x="254" y="68" font-size="44" font-weight="700">64</text>
+    <text id="projects" class="n" x="254" y="68" font-size="44" font-weight="700">66</text>
     <text class="l" x="254" y="96" font-size="15">open-source projects</text>
     <rect class="track" x="254" y="110" width="164" height="4" rx="2"/><rect class="b bar" style="animation-delay:.65s" x="254" y="110" width="104" height="4" rx="2"/>
   </g>

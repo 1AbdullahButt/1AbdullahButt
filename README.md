@@ -17,7 +17,7 @@
 - **I also build AI products myself:** apps you can talk to, an assistant that answers WhatsApp messages, and a tool that reads invoices.
 - **I come from fintech operations**, so I build for real business problems. Before this I made integrations that saved staff hours every workday.
 
-<p align="center"><img src="assets/stats.svg" width="100%" alt="93 fixes merged upstream, 64 open-source projects, 250+ code reviews given, 13 merged at Microsoft"></p>
+<p align="center"><img src="assets/stats.svg" width="100%" alt="95 fixes merged upstream, 66 open-source projects, 250+ code reviews given, 13 merged at Microsoft"></p>
 
 <p align="center"><img src="assets/activity.svg" width="100%" alt="My GitHub contributions per day over the last 12 weeks"></p>
 
@@ -60,6 +60,8 @@ Also: 7 merged in [microsoft/TokenEconomizer](https://github.com/microsoft/Token
 <!-- latest-merged:start -->
 | Merged | Project | Fix |
 |---|---|---|
+| 2026-12-07 | [TanStack/ai#2347](https://github.com/TanStack/ai/pull/2347) | fix(ai-mistral, ai-gemini): send the content of object-form systemPrompts |
+| 2026-12-06 | [Stranger6667/jsonschema#2086](https://github.com/Stranger6667/jsonschema/pull/2086) | fix: `pattern` rejecting the ECMA 262 escapes `\0` and `[\b]` |
 | 2026-12-06 | [ThinkInAIXYZ/go-mcp#209](https://github.com/ThinkInAIXYZ/go-mcp/pull/209) | fix: accept enum values on unsigned integer fields |
 | 2026-12-04 | [confident-ai/deepeval#3748](https://github.com/confident-ai/deepeval/pull/3748) | fix(classifiers): detect "no X" absence labels for classifier names ending in "ss" |
 | 2026-12-04 | [comet-ml/opik#9758](https://github.com/comet-ml/opik/pull/9758) | [issue-9757] [SDK] fix: keep booleans and numbers distinct in scan select() equality |
@@ -68,8 +70,6 @@ Also: 7 merged in [microsoft/TokenEconomizer](https://github.com/microsoft/Token
 | 2026-12-04 | [webpro-nl/knip#2506](https://github.com/webpro-nl/knip/pull/2506) | Ignore `//` line comments in the Less and Stylus compilers |
 | 2026-12-03 | [awslabs/elasticache-integration-client#289](https://github.com/awslabs/elasticache-integration-client/pull/289) | fix(python): reject a bulk string whose CRLF terminator is missing |
 | 2026-12-03 | [OHF-Voice/piper1-gpl#387](https://github.com/OHF-Voice/piper1-gpl/pull/387) | Keep phoneme alignments when a phoneme is missing from the id map |
-| 2026-12-03 | [Arize-ai/openinference#4479](https://github.com/Arize-ai/openinference/pull/4479) | fix(litellm): handle image_url given as a plain string |
-| 2026-12-01 | [googleapis/mcp-toolbox#4575](https://github.com/googleapis/mcp-toolbox/pull/4575) | fix(server): don't close stdio read channels while the reader can still send |
 <!-- latest-merged:end -->
 
 </details>

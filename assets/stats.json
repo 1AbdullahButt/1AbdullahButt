@@ -1,11 +1,18 @@
 {
-  "updated": "2026-12-07T13:12:51+00:00",
-  "merged_prs": 95,
-  "projects": 66,
+  "updated": "2026-12-08T14:17:58+00:00",
+  "merged_prs": 96,
+  "projects": 67,
   "reviews": "250+",
   "reviews_count": 274,
   "microsoft": 13,
   "latest_merged": [
+    {
+      "merged_at": "2026-12-07",
+      "repo": "wxt-dev/wxt",
+      "number": 2726,
+      "title": "fix: escape non-BMP noncharacters as surrogate pairs in `escapeUnicode`",
+      "url": "https://github.com/wxt-dev/wxt/pull/2726"
+    },
     {
       "merged_at": "2026-12-07",
       "repo": "TanStack/ai",
@@ -68,22 +75,11 @@
       "number": 289,
       "title": "fix(python): reject a bulk string whose CRLF terminator is missing",
       "url": "https://github.com/awslabs/elasticache-integration-client/pull/289"
-    },
-    {
-      "merged_at": "2026-12-03",
-      "repo": "OHF-Voice/piper1-gpl",
-      "number": 387,
-      "title": "Keep phoneme alignments when a phoneme is missing from the id map",
-      "url": "https://github.com/OHF-Voice/piper1-gpl/pull/387"
     }
   ],
   "contributions": {
-    "total": 1096,
+    "total": 1097,
     "days": [
-      {
-        "date": "2026-09-15",
-        "count": 0
-      },
       {
         "date": "2026-09-16",
         "count": 0
@@ -414,7 +410,11 @@
       },
       {
         "date": "2026-12-07",
-        "count": 10
+        "count": 11
+      },
+      {
+        "date": "2026-12-08",
+        "count": 0
       }
     ]
   }

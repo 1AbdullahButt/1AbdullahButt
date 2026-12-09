@@ -1,11 +1,39 @@
 {
-  "updated": "2026-12-08T14:17:58+00:00",
-  "merged_prs": 96,
-  "projects": 67,
+  "updated": "2026-12-09T16:31:38+00:00",
+  "merged_prs": 100,
+  "projects": 70,
   "reviews": "250+",
   "reviews_count": 274,
   "microsoft": 13,
   "latest_merged": [
+    {
+      "merged_at": "2026-12-09",
+      "repo": "bosun-ai/swiftide",
+      "number": 1270,
+      "title": "fix(anthropic): send an empty object as the input of a tool call without arguments",
+      "url": "https://github.com/bosun-ai/swiftide/pull/1270"
+    },
+    {
+      "merged_at": "2026-12-09",
+      "repo": "huggingface/speech-to-speech",
+      "number": 897,
+      "title": "Use the aliased parameter names in the tool prompt Args docs",
+      "url": "https://github.com/huggingface/speech-to-speech/pull/897"
+    },
+    {
+      "merged_at": "2026-12-09",
+      "repo": "fleetdm/fleet",
+      "number": 58008,
+      "title": "Map the @anthropic-ai/claude-code npm package to anthropic:claude_code CPE",
+      "url": "https://github.com/fleetdm/fleet/pull/58008"
+    },
+    {
+      "merged_at": "2026-12-09",
+      "repo": "camelot-dev/camelot",
+      "number": 893,
+      "title": "[MRG] Drop the index and header in TableList.export excel output",
+      "url": "https://github.com/camelot-dev/camelot/pull/893"
+    },
     {
       "merged_at": "2026-12-07",
       "repo": "wxt-dev/wxt",
@@ -47,43 +75,11 @@
       "number": 9758,
       "title": "[issue-9757] [SDK] fix: keep booleans and numbers distinct in scan select() equality",
       "url": "https://github.com/comet-ml/opik/pull/9758"
-    },
-    {
-      "merged_at": "2026-12-04",
-      "repo": "deepset-ai/haystack",
-      "number": 13752,
-      "title": "fix: keep statements that share a line in one PythonCodeSplitter chunk",
-      "url": "https://github.com/deepset-ai/haystack/pull/13752"
-    },
-    {
-      "merged_at": "2026-12-04",
-      "repo": "katspaugh/wavesurfer.js",
-      "number": 4459,
-      "title": "fix(Renderer): keep an explicit barGap of 0",
-      "url": "https://github.com/katspaugh/wavesurfer.js/pull/4459"
-    },
-    {
-      "merged_at": "2026-12-04",
-      "repo": "webpro-nl/knip",
-      "number": 2506,
-      "title": "Ignore `//` line comments in the Less and Stylus compilers",
-      "url": "https://github.com/webpro-nl/knip/pull/2506"
-    },
-    {
-      "merged_at": "2026-12-03",
-      "repo": "awslabs/elasticache-integration-client",
-      "number": 289,
-      "title": "fix(python): reject a bulk string whose CRLF terminator is missing",
-      "url": "https://github.com/awslabs/elasticache-integration-client/pull/289"
     }
   ],
   "contributions": {
-    "total": 1097,
+    "total": 1101,
     "days": [
-      {
-        "date": "2026-09-16",
-        "count": 0
-      },
       {
         "date": "2026-09-17",
         "count": 0
@@ -370,7 +366,7 @@
       },
       {
         "date": "2026-11-27",
-        "count": 25
+        "count": 26
       },
       {
         "date": "2026-11-28",
@@ -415,6 +411,10 @@
       {
         "date": "2026-12-08",
         "count": 0
+      },
+      {
+        "date": "2026-12-09",
+        "count": 3
       }
     ]
   }

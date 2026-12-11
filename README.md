@@ -17,7 +17,7 @@
 - **I also build AI products myself:** apps you can talk to, an assistant that answers WhatsApp messages, and a tool that reads invoices.
 - **I come from fintech operations**, so I build for real business problems. Before this I made integrations that saved staff hours every workday.
 
-<p align="center"><img src="assets/stats.svg" width="100%" alt="100 fixes merged upstream, 70 open-source projects, 250+ code reviews given, 13 merged at Microsoft"></p>
+<p align="center"><img src="assets/stats.svg" width="100%" alt="101 fixes merged upstream, 71 open-source projects, 250+ code reviews given, 13 merged at Microsoft"></p>
 
 <p align="center"><img src="assets/activity.svg" width="100%" alt="My GitHub contributions per day over the last 12 weeks"></p>
 
@@ -60,6 +60,7 @@ Also: 7 merged in [microsoft/TokenEconomizer](https://github.com/microsoft/Token
 <!-- latest-merged:start -->
 | Merged | Project | Fix |
 |---|---|---|
+| 2026-12-11 | [jeremychone/rust-genai#419](https://github.com/jeremychone/rust-genai/pull/419) | fix(ollama): send each tool response as its own tool message |
 | 2026-12-09 | [bosun-ai/swiftide#1270](https://github.com/bosun-ai/swiftide/pull/1270) | fix(anthropic): send an empty object as the input of a tool call without arguments |
 | 2026-12-09 | [huggingface/speech-to-speech#897](https://github.com/huggingface/speech-to-speech/pull/897) | Use the aliased parameter names in the tool prompt Args docs |
 | 2026-12-09 | [fleetdm/fleet#58008](https://github.com/fleetdm/fleet/pull/58008) | Map the @anthropic-ai/claude-code npm package to anthropic:claude_code CPE |
@@ -69,7 +70,6 @@ Also: 7 merged in [microsoft/TokenEconomizer](https://github.com/microsoft/Token
 | 2026-12-06 | [Stranger6667/jsonschema#2086](https://github.com/Stranger6667/jsonschema/pull/2086) | fix: `pattern` rejecting the ECMA 262 escapes `\0` and `[\b]` |
 | 2026-12-06 | [ThinkInAIXYZ/go-mcp#209](https://github.com/ThinkInAIXYZ/go-mcp/pull/209) | fix: accept enum values on unsigned integer fields |
 | 2026-12-04 | [confident-ai/deepeval#3748](https://github.com/confident-ai/deepeval/pull/3748) | fix(classifiers): detect "no X" absence labels for classifier names ending in "ss" |
-| 2026-12-04 | [comet-ml/opik#9758](https://github.com/comet-ml/opik/pull/9758) | [issue-9757] [SDK] fix: keep booleans and numbers distinct in scan select() equality |
 <!-- latest-merged:end -->
 
 </details>

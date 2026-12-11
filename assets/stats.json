@@ -1,11 +1,18 @@
 {
-  "updated": "2026-12-10T18:02:37+00:00",
-  "merged_prs": 100,
-  "projects": 70,
+  "updated": "2026-12-11T19:25:51+00:00",
+  "merged_prs": 101,
+  "projects": 71,
   "reviews": "250+",
   "reviews_count": 274,
   "microsoft": 13,
   "latest_merged": [
+    {
+      "merged_at": "2026-12-11",
+      "repo": "jeremychone/rust-genai",
+      "number": 419,
+      "title": "fix(ollama): send each tool response as its own tool message",
+      "url": "https://github.com/jeremychone/rust-genai/pull/419"
+    },
     {
       "merged_at": "2026-12-09",
       "repo": "bosun-ai/swiftide",
@@ -68,22 +75,11 @@
       "number": 3748,
       "title": "fix(classifiers): detect \"no X\" absence labels for classifier names ending in \"ss\"",
       "url": "https://github.com/confident-ai/deepeval/pull/3748"
-    },
-    {
-      "merged_at": "2026-12-04",
-      "repo": "comet-ml/opik",
-      "number": 9758,
-      "title": "[issue-9757] [SDK] fix: keep booleans and numbers distinct in scan select() equality",
-      "url": "https://github.com/comet-ml/opik/pull/9758"
     }
   ],
   "contributions": {
-    "total": 1102,
+    "total": 1107,
     "days": [
-      {
-        "date": "2026-09-18",
-        "count": 0
-      },
       {
         "date": "2026-09-19",
         "count": 0
@@ -286,7 +282,7 @@
       },
       {
         "date": "2026-11-08",
-        "count": 63
+        "count": 62
       },
       {
         "date": "2026-11-09",
@@ -415,6 +411,10 @@
       {
         "date": "2026-12-10",
         "count": 1
+      },
+      {
+        "date": "2026-12-11",
+        "count": 6
       }
     ]
   }

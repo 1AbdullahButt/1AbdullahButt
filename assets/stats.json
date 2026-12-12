@@ -1,11 +1,18 @@
 {
-  "updated": "2026-12-11T19:25:51+00:00",
-  "merged_prs": 101,
-  "projects": 71,
+  "updated": "2026-12-12T18:02:32+00:00",
+  "merged_prs": 102,
+  "projects": 72,
   "reviews": "250+",
-  "reviews_count": 274,
+  "reviews_count": 280,
   "microsoft": 13,
   "latest_merged": [
+    {
+      "merged_at": "2026-12-12",
+      "repo": "callowayproject/bump-my-version",
+      "number": 481,
+      "title": "Fix key_path writes when a key name repeats in the path",
+      "url": "https://github.com/callowayproject/bump-my-version/pull/481"
+    },
     {
       "merged_at": "2026-12-11",
       "repo": "jeremychone/rust-genai",
@@ -68,22 +75,11 @@
       "number": 209,
       "title": "fix: accept enum values on unsigned integer fields",
       "url": "https://github.com/ThinkInAIXYZ/go-mcp/pull/209"
-    },
-    {
-      "merged_at": "2026-12-04",
-      "repo": "confident-ai/deepeval",
-      "number": 3748,
-      "title": "fix(classifiers): detect \"no X\" absence labels for classifier names ending in \"ss\"",
-      "url": "https://github.com/confident-ai/deepeval/pull/3748"
     }
   ],
   "contributions": {
-    "total": 1107,
+    "total": 1119,
     "days": [
-      {
-        "date": "2026-09-19",
-        "count": 0
-      },
       {
         "date": "2026-09-20",
         "count": 0
@@ -282,7 +278,7 @@
       },
       {
         "date": "2026-11-08",
-        "count": 62
+        "count": 58
       },
       {
         "date": "2026-11-09",
@@ -410,11 +406,15 @@
       },
       {
         "date": "2026-12-10",
-        "count": 1
+        "count": 2
       },
       {
         "date": "2026-12-11",
         "count": 6
+      },
+      {
+        "date": "2026-12-12",
+        "count": 15
       }
     ]
   }

@@ -17,7 +17,7 @@
 - **I also build AI products myself:** apps you can talk to, an assistant that answers WhatsApp messages, and a tool that reads invoices.
 - **I come from fintech operations**, so I build for real business problems. Before this I made integrations that saved staff hours every workday.
 
-<p align="center"><img src="assets/stats.svg" width="100%" alt="102 fixes merged upstream, 72 open-source projects, 250+ code reviews given, 13 merged at Microsoft"></p>
+<p align="center"><img src="assets/stats.svg" width="100%" alt="104 fixes merged upstream, 74 open-source projects, 250+ code reviews given, 13 merged at Microsoft"></p>
 
 <p align="center"><img src="assets/activity.svg" width="100%" alt="My GitHub contributions per day over the last 12 weeks"></p>
 
@@ -60,6 +60,8 @@ Also: 7 merged in [microsoft/TokenEconomizer](https://github.com/microsoft/Token
 <!-- latest-merged:start -->
 | Merged | Project | Fix |
 |---|---|---|
+| 2026-12-13 | [BrianPugh/cyclopts#1151](https://github.com/BrianPugh/cyclopts/pull/1151) | fix: accept scientific notation without a decimal point for int |
+| 2026-12-12 | [ohler55/ojg#338](https://github.com/ohler55/ojg/pull/338) | oj, sen, gen: read 9223372036854775800 to max int64 as an int64 |
 | 2026-12-12 | [callowayproject/bump-my-version#481](https://github.com/callowayproject/bump-my-version/pull/481) | Fix key_path writes when a key name repeats in the path |
 | 2026-12-11 | [jeremychone/rust-genai#419](https://github.com/jeremychone/rust-genai/pull/419) | fix(ollama): send each tool response as its own tool message |
 | 2026-12-09 | [bosun-ai/swiftide#1270](https://github.com/bosun-ai/swiftide/pull/1270) | fix(anthropic): send an empty object as the input of a tool call without arguments |
@@ -68,8 +70,6 @@ Also: 7 merged in [microsoft/TokenEconomizer](https://github.com/microsoft/Token
 | 2026-12-09 | [camelot-dev/camelot#893](https://github.com/camelot-dev/camelot/pull/893) | [MRG] Drop the index and header in TableList.export excel output |
 | 2026-12-07 | [wxt-dev/wxt#2726](https://github.com/wxt-dev/wxt/pull/2726) | fix: escape non-BMP noncharacters as surrogate pairs in `escapeUnicode` |
 | 2026-12-07 | [TanStack/ai#2347](https://github.com/TanStack/ai/pull/2347) | fix(ai-mistral, ai-gemini): send the content of object-form systemPrompts |
-| 2026-12-06 | [Stranger6667/jsonschema#2086](https://github.com/Stranger6667/jsonschema/pull/2086) | fix: `pattern` rejecting the ECMA 262 escapes `\0` and `[\b]` |
-| 2026-12-06 | [ThinkInAIXYZ/go-mcp#209](https://github.com/ThinkInAIXYZ/go-mcp/pull/209) | fix: accept enum values on unsigned integer fields |
 <!-- latest-merged:end -->
 
 </details>

@@ -1,11 +1,25 @@
 {
-  "updated": "2026-12-12T18:02:32+00:00",
-  "merged_prs": 102,
-  "projects": 72,
+  "updated": "2026-12-13T17:31:59+00:00",
+  "merged_prs": 104,
+  "projects": 74,
   "reviews": "250+",
-  "reviews_count": 280,
+  "reviews_count": 285,
   "microsoft": 13,
   "latest_merged": [
+    {
+      "merged_at": "2026-12-13",
+      "repo": "BrianPugh/cyclopts",
+      "number": 1151,
+      "title": "fix: accept scientific notation without a decimal point for int",
+      "url": "https://github.com/BrianPugh/cyclopts/pull/1151"
+    },
+    {
+      "merged_at": "2026-12-12",
+      "repo": "ohler55/ojg",
+      "number": 338,
+      "title": "oj, sen, gen: read 9223372036854775800 to max int64 as an int64",
+      "url": "https://github.com/ohler55/ojg/pull/338"
+    },
     {
       "merged_at": "2026-12-12",
       "repo": "callowayproject/bump-my-version",
@@ -61,29 +75,11 @@
       "number": 2347,
       "title": "fix(ai-mistral, ai-gemini): send the content of object-form systemPrompts",
       "url": "https://github.com/TanStack/ai/pull/2347"
-    },
-    {
-      "merged_at": "2026-12-06",
-      "repo": "Stranger6667/jsonschema",
-      "number": 2086,
-      "title": "fix: `pattern` rejecting the ECMA 262 escapes `\\0` and `[\\b]`",
-      "url": "https://github.com/Stranger6667/jsonschema/pull/2086"
-    },
-    {
-      "merged_at": "2026-12-06",
-      "repo": "ThinkInAIXYZ/go-mcp",
-      "number": 209,
-      "title": "fix: accept enum values on unsigned integer fields",
-      "url": "https://github.com/ThinkInAIXYZ/go-mcp/pull/209"
     }
   ],
   "contributions": {
-    "total": 1119,
+    "total": 1134,
     "days": [
-      {
-        "date": "2026-09-20",
-        "count": 0
-      },
       {
         "date": "2026-09-21",
         "count": 0
@@ -278,7 +274,7 @@
       },
       {
         "date": "2026-11-08",
-        "count": 58
+        "count": 52
       },
       {
         "date": "2026-11-09",
@@ -414,7 +410,11 @@
       },
       {
         "date": "2026-12-12",
-        "count": 15
+        "count": 20
+      },
+      {
+        "date": "2026-12-13",
+        "count": 16
       }
     ]
   }

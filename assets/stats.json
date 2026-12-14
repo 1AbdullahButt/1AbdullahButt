@@ -1,11 +1,32 @@
 {
-  "updated": "2026-12-13T17:31:59+00:00",
-  "merged_prs": 104,
-  "projects": 74,
+  "updated": "2026-12-14T19:02:27+00:00",
+  "merged_prs": 107,
+  "projects": 77,
   "reviews": "250+",
-  "reviews_count": 285,
+  "reviews_count": 289,
   "microsoft": 13,
   "latest_merged": [
+    {
+      "merged_at": "2026-12-14",
+      "repo": "mozilla-ai/any-llm",
+      "number": 1780,
+      "title": "fix(sagemaker): keep the usage-only stream chunk without choices",
+      "url": "https://github.com/mozilla-ai/any-llm/pull/1780"
+    },
+    {
+      "merged_at": "2026-12-14",
+      "repo": "mauvilsa/jsonargparse",
+      "number": 1054,
+      "title": "Fix Namespace keys set inside a dict getting a clash mark",
+      "url": "https://github.com/mauvilsa/jsonargparse/pull/1054"
+    },
+    {
+      "merged_at": "2026-12-13",
+      "repo": "64bit/async-openai",
+      "number": 611,
+      "title": "fix(webhooks): don't overflow on very negative timestamps",
+      "url": "https://github.com/64bit/async-openai/pull/611"
+    },
     {
       "merged_at": "2026-12-13",
       "repo": "BrianPugh/cyclopts",
@@ -54,36 +75,11 @@
       "number": 58008,
       "title": "Map the @anthropic-ai/claude-code npm package to anthropic:claude_code CPE",
       "url": "https://github.com/fleetdm/fleet/pull/58008"
-    },
-    {
-      "merged_at": "2026-12-09",
-      "repo": "camelot-dev/camelot",
-      "number": 893,
-      "title": "[MRG] Drop the index and header in TableList.export excel output",
-      "url": "https://github.com/camelot-dev/camelot/pull/893"
-    },
-    {
-      "merged_at": "2026-12-07",
-      "repo": "wxt-dev/wxt",
-      "number": 2726,
-      "title": "fix: escape non-BMP noncharacters as surrogate pairs in `escapeUnicode`",
-      "url": "https://github.com/wxt-dev/wxt/pull/2726"
-    },
-    {
-      "merged_at": "2026-12-07",
-      "repo": "TanStack/ai",
-      "number": 2347,
-      "title": "fix(ai-mistral, ai-gemini): send the content of object-form systemPrompts",
-      "url": "https://github.com/TanStack/ai/pull/2347"
     }
   ],
   "contributions": {
-    "total": 1134,
+    "total": 1150,
     "days": [
-      {
-        "date": "2026-09-21",
-        "count": 0
-      },
       {
         "date": "2026-09-22",
         "count": 0
@@ -278,11 +274,11 @@
       },
       {
         "date": "2026-11-09",
-        "count": 60
+        "count": 58
       },
       {
         "date": "2026-11-10",
-        "count": 36
+        "count": 35
       },
       {
         "date": "2026-11-11",
@@ -290,7 +286,7 @@
       },
       {
         "date": "2026-11-12",
-        "count": 66
+        "count": 64
       },
       {
         "date": "2026-11-13",
@@ -415,6 +411,10 @@
       {
         "date": "2026-12-13",
         "count": 16
+      },
+      {
+        "date": "2026-12-14",
+        "count": 21
       }
     ]
   }

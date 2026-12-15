@@ -17,7 +17,7 @@
 - **I also build AI products myself:** apps you can talk to, an assistant that answers WhatsApp messages, and a tool that reads invoices.
 - **I come from fintech operations**, so I build for real business problems. Before this I made integrations that saved staff hours every workday.
 
-<p align="center"><img src="assets/stats.svg" width="100%" alt="107 fixes merged upstream, 77 open-source projects, 250+ code reviews given, 13 merged at Microsoft"></p>
+<p align="center"><img src="assets/stats.svg" width="100%" alt="112 fixes merged upstream, 81 open-source projects, 250+ code reviews given, 13 merged at Microsoft"></p>
 
 <p align="center"><img src="assets/activity.svg" width="100%" alt="My GitHub contributions per day over the last 12 weeks"></p>
 
@@ -60,16 +60,16 @@ Also: 7 merged in [microsoft/TokenEconomizer](https://github.com/microsoft/Token
 <!-- latest-merged:start -->
 | Merged | Project | Fix |
 |---|---|---|
+| 2026-12-15 | [getkin/kin-openapi#1488](https://github.com/getkin/kin-openapi/pull/1488) | openapi3filter: trim whitespace in values of header objects |
+| 2026-12-15 | [PyCQA/flake8-bugbear#695](https://github.com/PyCQA/flake8-bugbear/pull/695) | B950: measure a last line without a trailing newline in full |
+| 2026-12-15 | [rr-/docstring_parser#215](https://github.com/rr-/docstring_parser/pull/215) | attrdoc: read a class with a less indented string |
+| 2026-12-15 | [rr-/docstring_parser#216](https://github.com/rr-/docstring_parser/pull/216) | util: keep attributes in combine_docstrings |
+| 2026-12-15 | [PyCQA/docformatter#453](https://github.com/PyCQA/docformatter/pull/453) | fix: do not indent a paragraph that follows two blank lines |
 | 2026-12-14 | [mozilla-ai/any-llm#1780](https://github.com/mozilla-ai/any-llm/pull/1780) | fix(sagemaker): keep the usage-only stream chunk without choices |
 | 2026-12-14 | [mauvilsa/jsonargparse#1054](https://github.com/mauvilsa/jsonargparse/pull/1054) | Fix Namespace keys set inside a dict getting a clash mark |
 | 2026-12-13 | [64bit/async-openai#611](https://github.com/64bit/async-openai/pull/611) | fix(webhooks): don't overflow on very negative timestamps |
 | 2026-12-13 | [BrianPugh/cyclopts#1151](https://github.com/BrianPugh/cyclopts/pull/1151) | fix: accept scientific notation without a decimal point for int |
 | 2026-12-12 | [ohler55/ojg#338](https://github.com/ohler55/ojg/pull/338) | oj, sen, gen: read 9223372036854775800 to max int64 as an int64 |
-| 2026-12-12 | [callowayproject/bump-my-version#481](https://github.com/callowayproject/bump-my-version/pull/481) | Fix key_path writes when a key name repeats in the path |
-| 2026-12-11 | [jeremychone/rust-genai#419](https://github.com/jeremychone/rust-genai/pull/419) | fix(ollama): send each tool response as its own tool message |
-| 2026-12-09 | [bosun-ai/swiftide#1270](https://github.com/bosun-ai/swiftide/pull/1270) | fix(anthropic): send an empty object as the input of a tool call without arguments |
-| 2026-12-09 | [huggingface/speech-to-speech#897](https://github.com/huggingface/speech-to-speech/pull/897) | Use the aliased parameter names in the tool prompt Args docs |
-| 2026-12-09 | [fleetdm/fleet#58008](https://github.com/fleetdm/fleet/pull/58008) | Map the @anthropic-ai/claude-code npm package to anthropic:claude_code CPE |
 <!-- latest-merged:end -->
 
 </details>

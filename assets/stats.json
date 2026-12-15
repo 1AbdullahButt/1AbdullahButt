@@ -1,11 +1,46 @@
 {
-  "updated": "2026-12-14T19:02:27+00:00",
-  "merged_prs": 107,
-  "projects": 77,
+  "updated": "2026-12-15T22:58:22+00:00",
+  "merged_prs": 112,
+  "projects": 81,
   "reviews": "250+",
-  "reviews_count": 289,
+  "reviews_count": 296,
   "microsoft": 13,
   "latest_merged": [
+    {
+      "merged_at": "2026-12-15",
+      "repo": "getkin/kin-openapi",
+      "number": 1488,
+      "title": "openapi3filter: trim whitespace in values of header objects",
+      "url": "https://github.com/getkin/kin-openapi/pull/1488"
+    },
+    {
+      "merged_at": "2026-12-15",
+      "repo": "PyCQA/flake8-bugbear",
+      "number": 695,
+      "title": "B950: measure a last line without a trailing newline in full",
+      "url": "https://github.com/PyCQA/flake8-bugbear/pull/695"
+    },
+    {
+      "merged_at": "2026-12-15",
+      "repo": "rr-/docstring_parser",
+      "number": 215,
+      "title": "attrdoc: read a class with a less indented string",
+      "url": "https://github.com/rr-/docstring_parser/pull/215"
+    },
+    {
+      "merged_at": "2026-12-15",
+      "repo": "rr-/docstring_parser",
+      "number": 216,
+      "title": "util: keep attributes in combine_docstrings",
+      "url": "https://github.com/rr-/docstring_parser/pull/216"
+    },
+    {
+      "merged_at": "2026-12-15",
+      "repo": "PyCQA/docformatter",
+      "number": 453,
+      "title": "fix: do not indent a paragraph that follows two blank lines",
+      "url": "https://github.com/PyCQA/docformatter/pull/453"
+    },
     {
       "merged_at": "2026-12-14",
       "repo": "mozilla-ai/any-llm",
@@ -40,50 +75,11 @@
       "number": 338,
       "title": "oj, sen, gen: read 9223372036854775800 to max int64 as an int64",
       "url": "https://github.com/ohler55/ojg/pull/338"
-    },
-    {
-      "merged_at": "2026-12-12",
-      "repo": "callowayproject/bump-my-version",
-      "number": 481,
-      "title": "Fix key_path writes when a key name repeats in the path",
-      "url": "https://github.com/callowayproject/bump-my-version/pull/481"
-    },
-    {
-      "merged_at": "2026-12-11",
-      "repo": "jeremychone/rust-genai",
-      "number": 419,
-      "title": "fix(ollama): send each tool response as its own tool message",
-      "url": "https://github.com/jeremychone/rust-genai/pull/419"
-    },
-    {
-      "merged_at": "2026-12-09",
-      "repo": "bosun-ai/swiftide",
-      "number": 1270,
-      "title": "fix(anthropic): send an empty object as the input of a tool call without arguments",
-      "url": "https://github.com/bosun-ai/swiftide/pull/1270"
-    },
-    {
-      "merged_at": "2026-12-09",
-      "repo": "huggingface/speech-to-speech",
-      "number": 897,
-      "title": "Use the aliased parameter names in the tool prompt Args docs",
-      "url": "https://github.com/huggingface/speech-to-speech/pull/897"
-    },
-    {
-      "merged_at": "2026-12-09",
-      "repo": "fleetdm/fleet",
-      "number": 58008,
-      "title": "Map the @anthropic-ai/claude-code npm package to anthropic:claude_code CPE",
-      "url": "https://github.com/fleetdm/fleet/pull/58008"
     }
   ],
   "contributions": {
-    "total": 1150,
+    "total": 1192,
     "days": [
-      {
-        "date": "2026-09-22",
-        "count": 0
-      },
       {
         "date": "2026-09-23",
         "count": 0
@@ -286,15 +282,15 @@
       },
       {
         "date": "2026-11-12",
-        "count": 64
+        "count": 63
       },
       {
         "date": "2026-11-13",
-        "count": 34
+        "count": 31
       },
       {
         "date": "2026-11-14",
-        "count": 34
+        "count": 33
       },
       {
         "date": "2026-11-15",
@@ -414,7 +410,11 @@
       },
       {
         "date": "2026-12-14",
-        "count": 21
+        "count": 26
+      },
+      {
+        "date": "2026-12-15",
+        "count": 42
       }
     ]
   }

@@ -1,11 +1,18 @@
 {
-  "updated": "2026-12-15T22:58:22+00:00",
-  "merged_prs": 112,
+  "updated": "2026-12-16T14:16:40+00:00",
+  "merged_prs": 113,
   "projects": 81,
   "reviews": "250+",
   "reviews_count": 296,
   "microsoft": 13,
   "latest_merged": [
+    {
+      "merged_at": "2026-12-16",
+      "repo": "getkin/kin-openapi",
+      "number": 1489,
+      "title": "openapi2conv: convert the default collectionFormat of query arrays",
+      "url": "https://github.com/getkin/kin-openapi/pull/1489"
+    },
     {
       "merged_at": "2026-12-15",
       "repo": "getkin/kin-openapi",
@@ -68,22 +75,11 @@
       "number": 1151,
       "title": "fix: accept scientific notation without a decimal point for int",
       "url": "https://github.com/BrianPugh/cyclopts/pull/1151"
-    },
-    {
-      "merged_at": "2026-12-12",
-      "repo": "ohler55/ojg",
-      "number": 338,
-      "title": "oj, sen, gen: read 9223372036854775800 to max int64 as an int64",
-      "url": "https://github.com/ohler55/ojg/pull/338"
     }
   ],
   "contributions": {
-    "total": 1192,
+    "total": 1300,
     "days": [
-      {
-        "date": "2026-09-23",
-        "count": 0
-      },
       {
         "date": "2026-09-24",
         "count": 0
@@ -134,7 +130,7 @@
       },
       {
         "date": "2026-10-06",
-        "count": 0
+        "count": 1
       },
       {
         "date": "2026-10-07",
@@ -218,11 +214,11 @@
       },
       {
         "date": "2026-10-27",
-        "count": 1
+        "count": 25
       },
       {
         "date": "2026-10-28",
-        "count": 1
+        "count": 22
       },
       {
         "date": "2026-10-29",
@@ -378,7 +374,7 @@
       },
       {
         "date": "2026-12-06",
-        "count": 21
+        "count": 28
       },
       {
         "date": "2026-12-07",
@@ -398,11 +394,11 @@
       },
       {
         "date": "2026-12-11",
-        "count": 6
+        "count": 8
       },
       {
         "date": "2026-12-12",
-        "count": 20
+        "count": 21
       },
       {
         "date": "2026-12-13",
@@ -410,11 +406,15 @@
       },
       {
         "date": "2026-12-14",
-        "count": 26
+        "count": 28
       },
       {
         "date": "2026-12-15",
-        "count": 42
+        "count": 64
+      },
+      {
+        "date": "2026-12-16",
+        "count": 28
       }
     ]
   }

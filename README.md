@@ -17,7 +17,7 @@
 - **I also build AI products myself:** apps you can talk to, an assistant that answers WhatsApp messages, and a tool that reads invoices.
 - **I come from fintech operations**, so I build for real business problems. Before this I made integrations that saved staff hours every workday.
 
-<p align="center"><img src="assets/stats.svg" width="100%" alt="113 fixes merged upstream, 81 open-source projects, 250+ code reviews given, 13 merged at Microsoft"></p>
+<p align="center"><img src="assets/stats.svg" width="100%" alt="114 fixes merged upstream, 82 open-source projects, 250+ code reviews given, 13 merged at Microsoft"></p>
 
 <p align="center"><img src="assets/activity.svg" width="100%" alt="My GitHub contributions per day over the last 12 weeks"></p>
 
@@ -60,6 +60,7 @@ Also: 7 merged in [microsoft/TokenEconomizer](https://github.com/microsoft/Token
 <!-- latest-merged:start -->
 | Merged | Project | Fix |
 |---|---|---|
+| 2026-12-17 | [cfworker/cfworker#373](https://github.com/cfworker/cfworker/pull/373) | fix(json-schema): keep a sibling $ref's annotations out of in-place applicators |
 | 2026-12-16 | [getkin/kin-openapi#1489](https://github.com/getkin/kin-openapi/pull/1489) | openapi2conv: convert the default collectionFormat of query arrays |
 | 2026-12-15 | [getkin/kin-openapi#1488](https://github.com/getkin/kin-openapi/pull/1488) | openapi3filter: trim whitespace in values of header objects |
 | 2026-12-15 | [PyCQA/flake8-bugbear#695](https://github.com/PyCQA/flake8-bugbear/pull/695) | B950: measure a last line without a trailing newline in full |
@@ -69,7 +70,6 @@ Also: 7 merged in [microsoft/TokenEconomizer](https://github.com/microsoft/Token
 | 2026-12-14 | [mozilla-ai/any-llm#1780](https://github.com/mozilla-ai/any-llm/pull/1780) | fix(sagemaker): keep the usage-only stream chunk without choices |
 | 2026-12-14 | [mauvilsa/jsonargparse#1054](https://github.com/mauvilsa/jsonargparse/pull/1054) | Fix Namespace keys set inside a dict getting a clash mark |
 | 2026-12-13 | [64bit/async-openai#611](https://github.com/64bit/async-openai/pull/611) | fix(webhooks): don't overflow on very negative timestamps |
-| 2026-12-13 | [BrianPugh/cyclopts#1151](https://github.com/BrianPugh/cyclopts/pull/1151) | fix: accept scientific notation without a decimal point for int |
 <!-- latest-merged:end -->
 
 </details>

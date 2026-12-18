@@ -1,11 +1,18 @@
 {
-  "updated": "2026-12-17T09:42:53+00:00",
-  "merged_prs": 113,
-  "projects": 81,
+  "updated": "2026-12-18T09:29:25+00:00",
+  "merged_prs": 114,
+  "projects": 82,
   "reviews": "250+",
-  "reviews_count": 296,
+  "reviews_count": 299,
   "microsoft": 13,
   "latest_merged": [
+    {
+      "merged_at": "2026-12-17",
+      "repo": "cfworker/cfworker",
+      "number": 373,
+      "title": "fix(json-schema): keep a sibling $ref's annotations out of in-place applicators",
+      "url": "https://github.com/cfworker/cfworker/pull/373"
+    },
     {
       "merged_at": "2026-12-16",
       "repo": "getkin/kin-openapi",
@@ -68,22 +75,11 @@
       "number": 611,
       "title": "fix(webhooks): don't overflow on very negative timestamps",
       "url": "https://github.com/64bit/async-openai/pull/611"
-    },
-    {
-      "merged_at": "2026-12-13",
-      "repo": "BrianPugh/cyclopts",
-      "number": 1151,
-      "title": "fix: accept scientific notation without a decimal point for int",
-      "url": "https://github.com/BrianPugh/cyclopts/pull/1151"
     }
   ],
   "contributions": {
-    "total": 1320,
+    "total": 1357,
     "days": [
-      {
-        "date": "2026-09-25",
-        "count": 0
-      },
       {
         "date": "2026-09-26",
         "count": 0
@@ -282,11 +278,11 @@
       },
       {
         "date": "2026-11-14",
-        "count": 33
+        "count": 31
       },
       {
         "date": "2026-11-15",
-        "count": 12
+        "count": 10
       },
       {
         "date": "2026-11-16",
@@ -398,7 +394,7 @@
       },
       {
         "date": "2026-12-13",
-        "count": 16
+        "count": 17
       },
       {
         "date": "2026-12-14",
@@ -414,7 +410,11 @@
       },
       {
         "date": "2026-12-17",
-        "count": 13
+        "count": 23
+      },
+      {
+        "date": "2026-12-18",
+        "count": 30
       }
     ]
   }

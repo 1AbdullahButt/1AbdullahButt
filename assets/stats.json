@@ -1,11 +1,32 @@
 {
-  "updated": "2026-12-18T09:29:25+00:00",
-  "merged_prs": 114,
-  "projects": 82,
+  "updated": "2026-12-19T09:06:21+00:00",
+  "merged_prs": 117,
+  "projects": 84,
   "reviews": "250+",
   "reviews_count": 299,
   "microsoft": 13,
   "latest_merged": [
+    {
+      "merged_at": "2026-12-19",
+      "repo": "deepdoctection/deepdoctection",
+      "number": 475,
+      "title": "Respect max_datapoints when analyzing a directory or PDF bytes",
+      "url": "https://github.com/deepdoctection/deepdoctection/pull/475"
+    },
+    {
+      "merged_at": "2026-12-18",
+      "repo": "KoljaB/RealtimeSTT",
+      "number": 345,
+      "title": "fix: send true/false from stt-cli-client -s as booleans",
+      "url": "https://github.com/KoljaB/RealtimeSTT/pull/345"
+    },
+    {
+      "merged_at": "2026-12-18",
+      "repo": "umbraco/Umbraco-CMS",
+      "number": 24511,
+      "title": "Document Blueprints: Mark the name as required when saving a blueprint without one (closes #24474)",
+      "url": "https://github.com/umbraco/Umbraco-CMS/pull/24511"
+    },
     {
       "merged_at": "2026-12-17",
       "repo": "cfworker/cfworker",
@@ -54,36 +75,11 @@
       "number": 453,
       "title": "fix: do not indent a paragraph that follows two blank lines",
       "url": "https://github.com/PyCQA/docformatter/pull/453"
-    },
-    {
-      "merged_at": "2026-12-14",
-      "repo": "mozilla-ai/any-llm",
-      "number": 1780,
-      "title": "fix(sagemaker): keep the usage-only stream chunk without choices",
-      "url": "https://github.com/mozilla-ai/any-llm/pull/1780"
-    },
-    {
-      "merged_at": "2026-12-14",
-      "repo": "mauvilsa/jsonargparse",
-      "number": 1054,
-      "title": "Fix Namespace keys set inside a dict getting a clash mark",
-      "url": "https://github.com/mauvilsa/jsonargparse/pull/1054"
-    },
-    {
-      "merged_at": "2026-12-13",
-      "repo": "64bit/async-openai",
-      "number": 611,
-      "title": "fix(webhooks): don't overflow on very negative timestamps",
-      "url": "https://github.com/64bit/async-openai/pull/611"
     }
   ],
   "contributions": {
-    "total": 1357,
+    "total": 1377,
     "days": [
-      {
-        "date": "2026-09-26",
-        "count": 0
-      },
       {
         "date": "2026-09-27",
         "count": 0
@@ -330,7 +326,7 @@
       },
       {
         "date": "2026-11-27",
-        "count": 26
+        "count": 27
       },
       {
         "date": "2026-11-28",
@@ -362,7 +358,7 @@
       },
       {
         "date": "2026-12-05",
-        "count": 36
+        "count": 38
       },
       {
         "date": "2026-12-06",
@@ -414,7 +410,11 @@
       },
       {
         "date": "2026-12-18",
-        "count": 30
+        "count": 47
+      },
+      {
+        "date": "2026-12-19",
+        "count": 0
       }
     ]
   }

@@ -17,7 +17,7 @@
 - **I also build AI products myself:** apps you can talk to, an assistant that answers WhatsApp messages, and a tool that reads invoices.
 - **I come from fintech operations**, so I build for real business problems. Before this I made integrations that saved staff hours every workday.
 
-<p align="center"><img src="assets/stats.svg" width="100%" alt="114 fixes merged upstream, 82 open-source projects, 250+ code reviews given, 13 merged at Microsoft"></p>
+<p align="center"><img src="assets/stats.svg" width="100%" alt="117 fixes merged upstream, 84 open-source projects, 250+ code reviews given, 13 merged at Microsoft"></p>
 
 <p align="center"><img src="assets/activity.svg" width="100%" alt="My GitHub contributions per day over the last 12 weeks"></p>
 
@@ -60,6 +60,9 @@ Also: 7 merged in [microsoft/TokenEconomizer](https://github.com/microsoft/Token
 <!-- latest-merged:start -->
 | Merged | Project | Fix |
 |---|---|---|
+| 2026-12-19 | [deepdoctection/deepdoctection#475](https://github.com/deepdoctection/deepdoctection/pull/475) | Respect max_datapoints when analyzing a directory or PDF bytes |
+| 2026-12-18 | [KoljaB/RealtimeSTT#345](https://github.com/KoljaB/RealtimeSTT/pull/345) | fix: send true/false from stt-cli-client -s as booleans |
+| 2026-12-18 | [umbraco/Umbraco-CMS#24511](https://github.com/umbraco/Umbraco-CMS/pull/24511) | Document Blueprints: Mark the name as required when saving a blueprint without one (closes #24474) |
 | 2026-12-17 | [cfworker/cfworker#373](https://github.com/cfworker/cfworker/pull/373) | fix(json-schema): keep a sibling $ref's annotations out of in-place applicators |
 | 2026-12-16 | [getkin/kin-openapi#1489](https://github.com/getkin/kin-openapi/pull/1489) | openapi2conv: convert the default collectionFormat of query arrays |
 | 2026-12-15 | [getkin/kin-openapi#1488](https://github.com/getkin/kin-openapi/pull/1488) | openapi3filter: trim whitespace in values of header objects |
@@ -67,9 +70,6 @@ Also: 7 merged in [microsoft/TokenEconomizer](https://github.com/microsoft/Token
 | 2026-12-15 | [rr-/docstring_parser#215](https://github.com/rr-/docstring_parser/pull/215) | attrdoc: read a class with a less indented string |
 | 2026-12-15 | [rr-/docstring_parser#216](https://github.com/rr-/docstring_parser/pull/216) | util: keep attributes in combine_docstrings |
 | 2026-12-15 | [PyCQA/docformatter#453](https://github.com/PyCQA/docformatter/pull/453) | fix: do not indent a paragraph that follows two blank lines |
-| 2026-12-14 | [mozilla-ai/any-llm#1780](https://github.com/mozilla-ai/any-llm/pull/1780) | fix(sagemaker): keep the usage-only stream chunk without choices |
-| 2026-12-14 | [mauvilsa/jsonargparse#1054](https://github.com/mauvilsa/jsonargparse/pull/1054) | Fix Namespace keys set inside a dict getting a clash mark |
-| 2026-12-13 | [64bit/async-openai#611](https://github.com/64bit/async-openai/pull/611) | fix(webhooks): don't overflow on very negative timestamps |
 <!-- latest-merged:end -->
 
 </details>

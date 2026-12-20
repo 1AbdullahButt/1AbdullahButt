@@ -17,7 +17,7 @@
 - **I also build AI products myself:** apps you can talk to, an assistant that answers WhatsApp messages, and a tool that reads invoices.
 - **I come from fintech operations**, so I build for real business problems. Before this I made integrations that saved staff hours every workday.
 
-<p align="center"><img src="assets/stats.svg" width="100%" alt="117 fixes merged upstream, 84 open-source projects, 250+ code reviews given, 13 merged at Microsoft"></p>
+<p align="center"><img src="assets/stats.svg" width="100%" alt="120 fixes merged upstream, 86 open-source projects, 300+ code reviews given, 13 merged at Microsoft"></p>
 
 <p align="center"><img src="assets/activity.svg" width="100%" alt="My GitHub contributions per day over the last 12 weeks"></p>
 
@@ -60,6 +60,9 @@ Also: 7 merged in [microsoft/TokenEconomizer](https://github.com/microsoft/Token
 <!-- latest-merged:start -->
 | Merged | Project | Fix |
 |---|---|---|
+| 2026-12-19 | [jhillyerd/enmime#454](https://github.com/jhillyerd/enmime/pull/454) | fix: stop builders derived from a common MailBuilder sharing slices |
+| 2026-12-19 | [danielgtaylor/huma#1196](https://github.com/danielgtaylor/huma/pull/1196) | fix(conditional): let If-Match: * match any existing resource |
+| 2026-12-19 | [danielgtaylor/huma#1197](https://github.com/danielgtaylor/huma/pull/1197) | fix(casing): spell the default mbps suffix correctly |
 | 2026-12-19 | [deepdoctection/deepdoctection#475](https://github.com/deepdoctection/deepdoctection/pull/475) | Respect max_datapoints when analyzing a directory or PDF bytes |
 | 2026-12-18 | [KoljaB/RealtimeSTT#345](https://github.com/KoljaB/RealtimeSTT/pull/345) | fix: send true/false from stt-cli-client -s as booleans |
 | 2026-12-18 | [umbraco/Umbraco-CMS#24511](https://github.com/umbraco/Umbraco-CMS/pull/24511) | Document Blueprints: Mark the name as required when saving a blueprint without one (closes #24474) |
@@ -67,9 +70,6 @@ Also: 7 merged in [microsoft/TokenEconomizer](https://github.com/microsoft/Token
 | 2026-12-16 | [getkin/kin-openapi#1489](https://github.com/getkin/kin-openapi/pull/1489) | openapi2conv: convert the default collectionFormat of query arrays |
 | 2026-12-15 | [getkin/kin-openapi#1488](https://github.com/getkin/kin-openapi/pull/1488) | openapi3filter: trim whitespace in values of header objects |
 | 2026-12-15 | [PyCQA/flake8-bugbear#695](https://github.com/PyCQA/flake8-bugbear/pull/695) | B950: measure a last line without a trailing newline in full |
-| 2026-12-15 | [rr-/docstring_parser#215](https://github.com/rr-/docstring_parser/pull/215) | attrdoc: read a class with a less indented string |
-| 2026-12-15 | [rr-/docstring_parser#216](https://github.com/rr-/docstring_parser/pull/216) | util: keep attributes in combine_docstrings |
-| 2026-12-15 | [PyCQA/docformatter#453](https://github.com/PyCQA/docformatter/pull/453) | fix: do not indent a paragraph that follows two blank lines |
 <!-- latest-merged:end -->
 
 </details>

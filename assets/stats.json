@@ -1,11 +1,46 @@
 {
-  "updated": "2026-12-20T09:16:32+00:00",
-  "merged_prs": 120,
-  "projects": 86,
+  "updated": "2026-12-21T10:27:01+00:00",
+  "merged_prs": 125,
+  "projects": 91,
   "reviews": "300+",
-  "reviews_count": 301,
+  "reviews_count": 305,
   "microsoft": 13,
   "latest_merged": [
+    {
+      "merged_at": "2026-12-21",
+      "repo": "rhaiscript/rhai",
+      "number": 1258,
+      "title": "Insert at the start position when a BLOB splice portion is empty",
+      "url": "https://github.com/rhaiscript/rhai/pull/1258"
+    },
+    {
+      "merged_at": "2026-12-21",
+      "repo": "facelessuser/coloraide",
+      "number": 550,
+      "title": "Fix broadcasting of N-D arrays in algebra",
+      "url": "https://github.com/facelessuser/coloraide/pull/550"
+    },
+    {
+      "merged_at": "2026-12-20",
+      "repo": "ebroecker/canmatrix",
+      "number": 979,
+      "title": "kcd: keep the byte order and other attributes of the multiplexor",
+      "url": "https://github.com/ebroecker/canmatrix/pull/979"
+    },
+    {
+      "merged_at": "2026-12-20",
+      "repo": "duke-git/lancet",
+      "number": 469,
+      "title": "fix(package): [maputil] stop MapTo panicking on slices of maps",
+      "url": "https://github.com/duke-git/lancet/pull/469"
+    },
+    {
+      "merged_at": "2026-12-20",
+      "repo": "cantools/cantools",
+      "number": 937,
+      "title": "sym: write the frame id range of a multiplexed message once",
+      "url": "https://github.com/cantools/cantools/pull/937"
+    },
     {
       "merged_at": "2026-12-19",
       "repo": "jhillyerd/enmime",
@@ -40,50 +75,11 @@
       "number": 345,
       "title": "fix: send true/false from stt-cli-client -s as booleans",
       "url": "https://github.com/KoljaB/RealtimeSTT/pull/345"
-    },
-    {
-      "merged_at": "2026-12-18",
-      "repo": "umbraco/Umbraco-CMS",
-      "number": 24511,
-      "title": "Document Blueprints: Mark the name as required when saving a blueprint without one (closes #24474)",
-      "url": "https://github.com/umbraco/Umbraco-CMS/pull/24511"
-    },
-    {
-      "merged_at": "2026-12-17",
-      "repo": "cfworker/cfworker",
-      "number": 373,
-      "title": "fix(json-schema): keep a sibling $ref's annotations out of in-place applicators",
-      "url": "https://github.com/cfworker/cfworker/pull/373"
-    },
-    {
-      "merged_at": "2026-12-16",
-      "repo": "getkin/kin-openapi",
-      "number": 1489,
-      "title": "openapi2conv: convert the default collectionFormat of query arrays",
-      "url": "https://github.com/getkin/kin-openapi/pull/1489"
-    },
-    {
-      "merged_at": "2026-12-15",
-      "repo": "getkin/kin-openapi",
-      "number": 1488,
-      "title": "openapi3filter: trim whitespace in values of header objects",
-      "url": "https://github.com/getkin/kin-openapi/pull/1488"
-    },
-    {
-      "merged_at": "2026-12-15",
-      "repo": "PyCQA/flake8-bugbear",
-      "number": 695,
-      "title": "B950: measure a last line without a trailing newline in full",
-      "url": "https://github.com/PyCQA/flake8-bugbear/pull/695"
     }
   ],
   "contributions": {
-    "total": 1386,
+    "total": 1412,
     "days": [
-      {
-        "date": "2026-09-28",
-        "count": 0
-      },
       {
         "date": "2026-09-29",
         "count": 0
@@ -282,19 +278,19 @@
       },
       {
         "date": "2026-11-17",
-        "count": 28
+        "count": 25
       },
       {
         "date": "2026-11-18",
-        "count": 28
+        "count": 27
       },
       {
         "date": "2026-11-19",
-        "count": 9
+        "count": 6
       },
       {
         "date": "2026-11-20",
-        "count": 33
+        "count": 31
       },
       {
         "date": "2026-11-21",
@@ -414,7 +410,11 @@
       },
       {
         "date": "2026-12-20",
-        "count": 11
+        "count": 31
+      },
+      {
+        "date": "2026-12-21",
+        "count": 15
       }
     ]
   }

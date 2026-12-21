@@ -17,7 +17,7 @@
 - **I also build AI products myself:** apps you can talk to, an assistant that answers WhatsApp messages, and a tool that reads invoices.
 - **I come from fintech operations**, so I build for real business problems. Before this I made integrations that saved staff hours every workday.
 
-<p align="center"><img src="assets/stats.svg" width="100%" alt="120 fixes merged upstream, 86 open-source projects, 300+ code reviews given, 13 merged at Microsoft"></p>
+<p align="center"><img src="assets/stats.svg" width="100%" alt="125 fixes merged upstream, 91 open-source projects, 300+ code reviews given, 13 merged at Microsoft"></p>
 
 <p align="center"><img src="assets/activity.svg" width="100%" alt="My GitHub contributions per day over the last 12 weeks"></p>
 
@@ -60,16 +60,16 @@ Also: 7 merged in [microsoft/TokenEconomizer](https://github.com/microsoft/Token
 <!-- latest-merged:start -->
 | Merged | Project | Fix |
 |---|---|---|
+| 2026-12-21 | [rhaiscript/rhai#1258](https://github.com/rhaiscript/rhai/pull/1258) | Insert at the start position when a BLOB splice portion is empty |
+| 2026-12-21 | [facelessuser/coloraide#550](https://github.com/facelessuser/coloraide/pull/550) | Fix broadcasting of N-D arrays in algebra |
+| 2026-12-20 | [ebroecker/canmatrix#979](https://github.com/ebroecker/canmatrix/pull/979) | kcd: keep the byte order and other attributes of the multiplexor |
+| 2026-12-20 | [duke-git/lancet#469](https://github.com/duke-git/lancet/pull/469) | fix(package): [maputil] stop MapTo panicking on slices of maps |
+| 2026-12-20 | [cantools/cantools#937](https://github.com/cantools/cantools/pull/937) | sym: write the frame id range of a multiplexed message once |
 | 2026-12-19 | [jhillyerd/enmime#454](https://github.com/jhillyerd/enmime/pull/454) | fix: stop builders derived from a common MailBuilder sharing slices |
 | 2026-12-19 | [danielgtaylor/huma#1196](https://github.com/danielgtaylor/huma/pull/1196) | fix(conditional): let If-Match: * match any existing resource |
 | 2026-12-19 | [danielgtaylor/huma#1197](https://github.com/danielgtaylor/huma/pull/1197) | fix(casing): spell the default mbps suffix correctly |
 | 2026-12-19 | [deepdoctection/deepdoctection#475](https://github.com/deepdoctection/deepdoctection/pull/475) | Respect max_datapoints when analyzing a directory or PDF bytes |
 | 2026-12-18 | [KoljaB/RealtimeSTT#345](https://github.com/KoljaB/RealtimeSTT/pull/345) | fix: send true/false from stt-cli-client -s as booleans |
-| 2026-12-18 | [umbraco/Umbraco-CMS#24511](https://github.com/umbraco/Umbraco-CMS/pull/24511) | Document Blueprints: Mark the name as required when saving a blueprint without one (closes #24474) |
-| 2026-12-17 | [cfworker/cfworker#373](https://github.com/cfworker/cfworker/pull/373) | fix(json-schema): keep a sibling $ref's annotations out of in-place applicators |
-| 2026-12-16 | [getkin/kin-openapi#1489](https://github.com/getkin/kin-openapi/pull/1489) | openapi2conv: convert the default collectionFormat of query arrays |
-| 2026-12-15 | [getkin/kin-openapi#1488](https://github.com/getkin/kin-openapi/pull/1488) | openapi3filter: trim whitespace in values of header objects |
-| 2026-12-15 | [PyCQA/flake8-bugbear#695](https://github.com/PyCQA/flake8-bugbear/pull/695) | B950: measure a last line without a trailing newline in full |
 <!-- latest-merged:end -->
 
 </details>

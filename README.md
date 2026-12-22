@@ -17,7 +17,7 @@
 - **I also build AI products myself:** apps you can talk to, an assistant that answers WhatsApp messages, and a tool that reads invoices.
 - **I come from fintech operations**, so I build for real business problems. Before this I made integrations that saved staff hours every workday.
 
-<p align="center"><img src="assets/stats.svg" width="100%" alt="125 fixes merged upstream, 91 open-source projects, 300+ code reviews given, 13 merged at Microsoft"></p>
+<p align="center"><img src="assets/stats.svg" width="100%" alt="130 fixes merged upstream, 96 open-source projects, 300+ code reviews given, 13 merged at Microsoft"></p>
 
 <p align="center"><img src="assets/activity.svg" width="100%" alt="My GitHub contributions per day over the last 12 weeks"></p>
 
@@ -60,16 +60,16 @@ Also: 7 merged in [microsoft/TokenEconomizer](https://github.com/microsoft/Token
 <!-- latest-merged:start -->
 | Merged | Project | Fix |
 |---|---|---|
+| 2026-12-22 | [earwig/mwparserfromhell#381](https://github.com/earwig/mwparserfromhell/pull/381) | Treat a double quote as a marker in the C tokenizer |
+| 2026-12-22 | [mattn/go-shellwords#100](https://github.com/mattn/go-shellwords/pull/100) | Read only ASCII letters, digits and _ as a variable name |
+| 2026-12-22 | [NVIDIA/warp#2345](https://github.com/NVIDIA/warp/pull/2345) | Honor DLTensor.byte_offset in from_dlpack (GH-2344) |
+| 2026-12-22 | [aaronsb/obsidian-mcp-plugin#358](https://github.com/aaronsb/obsidian-mcp-plugin/pull/358) | fix(edit): append to a heading with one blank separator |
+| 2026-12-22 | [ocrmypdf/OCRmyPDF#1804](https://github.com/ocrmypdf/OCRmyPDF/pull/1804) | Render hOCR text that has no ocr_par elements |
 | 2026-12-21 | [rhaiscript/rhai#1258](https://github.com/rhaiscript/rhai/pull/1258) | Insert at the start position when a BLOB splice portion is empty |
 | 2026-12-21 | [facelessuser/coloraide#550](https://github.com/facelessuser/coloraide/pull/550) | Fix broadcasting of N-D arrays in algebra |
 | 2026-12-20 | [ebroecker/canmatrix#979](https://github.com/ebroecker/canmatrix/pull/979) | kcd: keep the byte order and other attributes of the multiplexor |
 | 2026-12-20 | [duke-git/lancet#469](https://github.com/duke-git/lancet/pull/469) | fix(package): [maputil] stop MapTo panicking on slices of maps |
 | 2026-12-20 | [cantools/cantools#937](https://github.com/cantools/cantools/pull/937) | sym: write the frame id range of a multiplexed message once |
-| 2026-12-19 | [jhillyerd/enmime#454](https://github.com/jhillyerd/enmime/pull/454) | fix: stop builders derived from a common MailBuilder sharing slices |
-| 2026-12-19 | [danielgtaylor/huma#1196](https://github.com/danielgtaylor/huma/pull/1196) | fix(conditional): let If-Match: * match any existing resource |
-| 2026-12-19 | [danielgtaylor/huma#1197](https://github.com/danielgtaylor/huma/pull/1197) | fix(casing): spell the default mbps suffix correctly |
-| 2026-12-19 | [deepdoctection/deepdoctection#475](https://github.com/deepdoctection/deepdoctection/pull/475) | Respect max_datapoints when analyzing a directory or PDF bytes |
-| 2026-12-18 | [KoljaB/RealtimeSTT#345](https://github.com/KoljaB/RealtimeSTT/pull/345) | fix: send true/false from stt-cli-client -s as booleans |
 <!-- latest-merged:end -->
 
 </details>

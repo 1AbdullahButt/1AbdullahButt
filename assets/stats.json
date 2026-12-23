@@ -1,11 +1,25 @@
 {
-  "updated": "2026-12-22T10:05:01+00:00",
-  "merged_prs": 130,
-  "projects": 96,
+  "updated": "2026-12-23T09:53:21+00:00",
+  "merged_prs": 132,
+  "projects": 98,
   "reviews": "300+",
   "reviews_count": 307,
   "microsoft": 13,
   "latest_merged": [
+    {
+      "merged_at": "2026-12-23",
+      "repo": "pepperoni21/ollama-rs",
+      "number": 427,
+      "title": "fix(macros): keep description bullets that are not parameter docs",
+      "url": "https://github.com/pepperoni21/ollama-rs/pull/427"
+    },
+    {
+      "merged_at": "2026-12-23",
+      "repo": "chardet/chardet",
+      "number": 467,
+      "title": "Ignore a UTF-16/32 PEP 263 coding cookie read as ASCII",
+      "url": "https://github.com/chardet/chardet/pull/467"
+    },
     {
       "merged_at": "2026-12-22",
       "repo": "earwig/mwparserfromhell",
@@ -61,29 +75,11 @@
       "number": 979,
       "title": "kcd: keep the byte order and other attributes of the multiplexor",
       "url": "https://github.com/ebroecker/canmatrix/pull/979"
-    },
-    {
-      "merged_at": "2026-12-20",
-      "repo": "duke-git/lancet",
-      "number": 469,
-      "title": "fix(package): [maputil] stop MapTo panicking on slices of maps",
-      "url": "https://github.com/duke-git/lancet/pull/469"
-    },
-    {
-      "merged_at": "2026-12-20",
-      "repo": "cantools/cantools",
-      "number": 937,
-      "title": "sym: write the frame id range of a multiplexed message once",
-      "url": "https://github.com/cantools/cantools/pull/937"
     }
   ],
   "contributions": {
-    "total": 1431,
+    "total": 1438,
     "days": [
-      {
-        "date": "2026-09-30",
-        "count": 0
-      },
       {
         "date": "2026-10-01",
         "count": 0
@@ -382,7 +378,7 @@
       },
       {
         "date": "2026-12-14",
-        "count": 28
+        "count": 29
       },
       {
         "date": "2026-12-15",
@@ -414,7 +410,11 @@
       },
       {
         "date": "2026-12-22",
-        "count": 20
+        "count": 17
+      },
+      {
+        "date": "2026-12-23",
+        "count": 9
       }
     ]
   }

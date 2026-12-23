@@ -17,7 +17,7 @@
 - **I also build AI products myself:** apps you can talk to, an assistant that answers WhatsApp messages, and a tool that reads invoices.
 - **I come from fintech operations**, so I build for real business problems. Before this I made integrations that saved staff hours every workday.
 
-<p align="center"><img src="assets/stats.svg" width="100%" alt="130 fixes merged upstream, 96 open-source projects, 300+ code reviews given, 13 merged at Microsoft"></p>
+<p align="center"><img src="assets/stats.svg" width="100%" alt="132 fixes merged upstream, 98 open-source projects, 300+ code reviews given, 13 merged at Microsoft"></p>
 
 <p align="center"><img src="assets/activity.svg" width="100%" alt="My GitHub contributions per day over the last 12 weeks"></p>
 
@@ -60,6 +60,8 @@ Also: 7 merged in [microsoft/TokenEconomizer](https://github.com/microsoft/Token
 <!-- latest-merged:start -->
 | Merged | Project | Fix |
 |---|---|---|
+| 2026-12-23 | [pepperoni21/ollama-rs#427](https://github.com/pepperoni21/ollama-rs/pull/427) | fix(macros): keep description bullets that are not parameter docs |
+| 2026-12-23 | [chardet/chardet#467](https://github.com/chardet/chardet/pull/467) | Ignore a UTF-16/32 PEP 263 coding cookie read as ASCII |
 | 2026-12-22 | [earwig/mwparserfromhell#381](https://github.com/earwig/mwparserfromhell/pull/381) | Treat a double quote as a marker in the C tokenizer |
 | 2026-12-22 | [mattn/go-shellwords#100](https://github.com/mattn/go-shellwords/pull/100) | Read only ASCII letters, digits and _ as a variable name |
 | 2026-12-22 | [NVIDIA/warp#2345](https://github.com/NVIDIA/warp/pull/2345) | Honor DLTensor.byte_offset in from_dlpack (GH-2344) |
@@ -68,8 +70,6 @@ Also: 7 merged in [microsoft/TokenEconomizer](https://github.com/microsoft/Token
 | 2026-12-21 | [rhaiscript/rhai#1258](https://github.com/rhaiscript/rhai/pull/1258) | Insert at the start position when a BLOB splice portion is empty |
 | 2026-12-21 | [facelessuser/coloraide#550](https://github.com/facelessuser/coloraide/pull/550) | Fix broadcasting of N-D arrays in algebra |
 | 2026-12-20 | [ebroecker/canmatrix#979](https://github.com/ebroecker/canmatrix/pull/979) | kcd: keep the byte order and other attributes of the multiplexor |
-| 2026-12-20 | [duke-git/lancet#469](https://github.com/duke-git/lancet/pull/469) | fix(package): [maputil] stop MapTo panicking on slices of maps |
-| 2026-12-20 | [cantools/cantools#937](https://github.com/cantools/cantools/pull/937) | sym: write the frame id range of a multiplexed message once |
 <!-- latest-merged:end -->
 
 </details>

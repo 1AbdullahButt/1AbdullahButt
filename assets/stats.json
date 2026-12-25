@@ -1,11 +1,18 @@
 {
-  "updated": "2026-12-24T10:14:11+00:00",
-  "merged_prs": 135,
-  "projects": 101,
+  "updated": "2026-12-25T10:23:25+00:00",
+  "merged_prs": 136,
+  "projects": 102,
   "reviews": "300+",
   "reviews_count": 307,
   "microsoft": 13,
   "latest_merged": [
+    {
+      "merged_at": "2026-12-24",
+      "repo": "rany2/edge-tts",
+      "number": 540,
+      "title": "fix: keep the progress bar moving through text with control characters",
+      "url": "https://github.com/rany2/edge-tts/pull/540"
+    },
     {
       "merged_at": "2026-12-23",
       "repo": "jedib0t/go-pretty",
@@ -68,22 +75,11 @@
       "number": 358,
       "title": "fix(edit): append to a heading with one blank separator",
       "url": "https://github.com/aaronsb/obsidian-mcp-plugin/pull/358"
-    },
-    {
-      "merged_at": "2026-12-22",
-      "repo": "ocrmypdf/OCRmyPDF",
-      "number": 1804,
-      "title": "Render hOCR text that has no ocr_par elements",
-      "url": "https://github.com/ocrmypdf/OCRmyPDF/pull/1804"
     }
   ],
   "contributions": {
-    "total": 1468,
+    "total": 1482,
     "days": [
-      {
-        "date": "2026-10-02",
-        "count": 0
-      },
       {
         "date": "2026-10-03",
         "count": 0
@@ -334,7 +330,7 @@
       },
       {
         "date": "2026-12-04",
-        "count": 8
+        "count": 10
       },
       {
         "date": "2026-12-05",
@@ -414,7 +410,11 @@
       },
       {
         "date": "2026-12-24",
-        "count": 9
+        "count": 17
+      },
+      {
+        "date": "2026-12-25",
+        "count": 4
       }
     ]
   }

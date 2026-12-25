@@ -17,7 +17,7 @@
 - **I also build AI products myself:** apps you can talk to, an assistant that answers WhatsApp messages, and a tool that reads invoices.
 - **I come from fintech operations**, so I build for real business problems. Before this I made integrations that saved staff hours every workday.
 
-<p align="center"><img src="assets/stats.svg" width="100%" alt="135 fixes merged upstream, 101 open-source projects, 300+ code reviews given, 13 merged at Microsoft"></p>
+<p align="center"><img src="assets/stats.svg" width="100%" alt="136 fixes merged upstream, 102 open-source projects, 300+ code reviews given, 13 merged at Microsoft"></p>
 
 <p align="center"><img src="assets/activity.svg" width="100%" alt="My GitHub contributions per day over the last 12 weeks"></p>
 
@@ -60,6 +60,7 @@ Also: 7 merged in [microsoft/TokenEconomizer](https://github.com/microsoft/Token
 <!-- latest-merged:start -->
 | Merged | Project | Fix |
 |---|---|---|
+| 2026-12-24 | [rany2/edge-tts#540](https://github.com/rany2/edge-tts/pull/540) | fix: keep the progress bar moving through text with control characters |
 | 2026-12-23 | [jedib0t/go-pretty#525](https://github.com/jedib0t/go-pretty/pull/525) | table: keep the unfinished row marker aligned after wide characters |
 | 2026-12-23 | [rickb777/date#42](https://github.com/rickb777/date/pull/42) | Use the local clock time in Date.Time on daylight-saving days |
 | 2026-12-23 | [xlwings/jsondiff#101](https://github.com/xlwings/jsondiff/pull/101) | Write tuples as plain sequences in YamlDumper |
@@ -69,7 +70,6 @@ Also: 7 merged in [microsoft/TokenEconomizer](https://github.com/microsoft/Token
 | 2026-12-22 | [mattn/go-shellwords#100](https://github.com/mattn/go-shellwords/pull/100) | Read only ASCII letters, digits and _ as a variable name |
 | 2026-12-22 | [NVIDIA/warp#2345](https://github.com/NVIDIA/warp/pull/2345) | Honor DLTensor.byte_offset in from_dlpack (GH-2344) |
 | 2026-12-22 | [aaronsb/obsidian-mcp-plugin#358](https://github.com/aaronsb/obsidian-mcp-plugin/pull/358) | fix(edit): append to a heading with one blank separator |
-| 2026-12-22 | [ocrmypdf/OCRmyPDF#1804](https://github.com/ocrmypdf/OCRmyPDF/pull/1804) | Render hOCR text that has no ocr_par elements |
 <!-- latest-merged:end -->
 
 </details>

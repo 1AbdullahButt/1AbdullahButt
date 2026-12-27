@@ -1,11 +1,18 @@
 {
-  "updated": "2026-12-26T09:50:33+00:00",
-  "merged_prs": 138,
-  "projects": 103,
+  "updated": "2026-12-27T10:10:43+00:00",
+  "merged_prs": 139,
+  "projects": 104,
   "reviews": "300+",
-  "reviews_count": 307,
+  "reviews_count": 309,
   "microsoft": 13,
   "latest_merged": [
+    {
+      "merged_at": "2026-12-26",
+      "repo": "feed-rs/feed-rs",
+      "number": 336,
+      "title": "Convert NPT fractional seconds without f32 rounding",
+      "url": "https://github.com/feed-rs/feed-rs/pull/336"
+    },
     {
       "merged_at": "2026-12-26",
       "repo": "dprint/jsonc-parser",
@@ -68,22 +75,11 @@
       "number": 381,
       "title": "Treat a double quote as a marker in the C tokenizer",
       "url": "https://github.com/earwig/mwparserfromhell/pull/381"
-    },
-    {
-      "merged_at": "2026-12-22",
-      "repo": "mattn/go-shellwords",
-      "number": 100,
-      "title": "Read only ASCII letters, digits and _ as a variable name",
-      "url": "https://github.com/mattn/go-shellwords/pull/100"
     }
   ],
   "contributions": {
-    "total": 1489,
+    "total": 1510,
     "days": [
-      {
-        "date": "2026-10-04",
-        "count": 0
-      },
       {
         "date": "2026-10-05",
         "count": 0
@@ -222,7 +218,7 @@
       },
       {
         "date": "2026-11-08",
-        "count": 52
+        "count": 60
       },
       {
         "date": "2026-11-09",
@@ -282,11 +278,11 @@
       },
       {
         "date": "2026-11-23",
-        "count": 53
+        "count": 52
       },
       {
         "date": "2026-11-24",
-        "count": 36
+        "count": 34
       },
       {
         "date": "2026-11-25",
@@ -382,7 +378,7 @@
       },
       {
         "date": "2026-12-18",
-        "count": 46
+        "count": 47
       },
       {
         "date": "2026-12-19",
@@ -415,6 +411,10 @@
       {
         "date": "2026-12-26",
         "count": 5
+      },
+      {
+        "date": "2026-12-27",
+        "count": 15
       }
     ]
   }

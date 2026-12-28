@@ -1,11 +1,25 @@
 {
-  "updated": "2026-12-27T10:10:43+00:00",
-  "merged_prs": 139,
-  "projects": 104,
+  "updated": "2026-12-28T11:18:35+00:00",
+  "merged_prs": 141,
+  "projects": 105,
   "reviews": "300+",
   "reviews_count": 309,
   "microsoft": 13,
   "latest_merged": [
+    {
+      "merged_at": "2026-12-27",
+      "repo": "pyscaffold/configupdater",
+      "number": 207,
+      "title": "Read an indented comment after an option without value as a comment",
+      "url": "https://github.com/pyscaffold/configupdater/pull/207"
+    },
+    {
+      "merged_at": "2026-12-27",
+      "repo": "pyscaffold/configupdater",
+      "number": 206,
+      "title": "Keep lines that hold only an inline comment when reading",
+      "url": "https://github.com/pyscaffold/configupdater/pull/206"
+    },
     {
       "merged_at": "2026-12-26",
       "repo": "feed-rs/feed-rs",
@@ -61,29 +75,11 @@
       "number": 427,
       "title": "fix(macros): keep description bullets that are not parameter docs",
       "url": "https://github.com/pepperoni21/ollama-rs/pull/427"
-    },
-    {
-      "merged_at": "2026-12-23",
-      "repo": "chardet/chardet",
-      "number": 467,
-      "title": "Ignore a UTF-16/32 PEP 263 coding cookie read as ASCII",
-      "url": "https://github.com/chardet/chardet/pull/467"
-    },
-    {
-      "merged_at": "2026-12-22",
-      "repo": "earwig/mwparserfromhell",
-      "number": 381,
-      "title": "Treat a double quote as a marker in the C tokenizer",
-      "url": "https://github.com/earwig/mwparserfromhell/pull/381"
     }
   ],
   "contributions": {
-    "total": 1510,
+    "total": 1622,
     "days": [
-      {
-        "date": "2026-10-05",
-        "count": 0
-      },
       {
         "date": "2026-10-06",
         "count": 1
@@ -366,7 +362,7 @@
       },
       {
         "date": "2026-12-15",
-        "count": 64
+        "count": 66
       },
       {
         "date": "2026-12-16",
@@ -414,7 +410,11 @@
       },
       {
         "date": "2026-12-27",
-        "count": 15
+        "count": 52
+      },
+      {
+        "date": "2026-12-28",
+        "count": 73
       }
     ]
   }

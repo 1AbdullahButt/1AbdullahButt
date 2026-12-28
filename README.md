@@ -17,7 +17,7 @@
 - **I also build AI products myself:** apps you can talk to, an assistant that answers WhatsApp messages, and a tool that reads invoices.
 - **I come from fintech operations**, so I build for real business problems. Before this I made integrations that saved staff hours every workday.
 
-<p align="center"><img src="assets/stats.svg" width="100%" alt="139 fixes merged upstream, 104 open-source projects, 300+ code reviews given, 13 merged at Microsoft"></p>
+<p align="center"><img src="assets/stats.svg" width="100%" alt="141 fixes merged upstream, 105 open-source projects, 300+ code reviews given, 13 merged at Microsoft"></p>
 
 <p align="center"><img src="assets/activity.svg" width="100%" alt="My GitHub contributions per day over the last 12 weeks"></p>
 
@@ -60,6 +60,8 @@ Also: 7 merged in [microsoft/TokenEconomizer](https://github.com/microsoft/Token
 <!-- latest-merged:start -->
 | Merged | Project | Fix |
 |---|---|---|
+| 2026-12-27 | [pyscaffold/configupdater#207](https://github.com/pyscaffold/configupdater/pull/207) | Read an indented comment after an option without value as a comment |
+| 2026-12-27 | [pyscaffold/configupdater#206](https://github.com/pyscaffold/configupdater/pull/206) | Keep lines that hold only an inline comment when reading |
 | 2026-12-26 | [feed-rs/feed-rs#336](https://github.com/feed-rs/feed-rs/pull/336) | Convert NPT fractional seconds without f32 rounding |
 | 2026-12-26 | [dprint/jsonc-parser#93](https://github.com/dprint/jsonc-parser/pull/93) | fix: keep hexadecimal numbers past i64 as numbers in serde_json conversion |
 | 2026-12-26 | [dprint/jsonc-parser#94](https://github.com/dprint/jsonc-parser/pull/94) | fix: skip the byte order mark (U+FEFF) as whitespace |
@@ -68,8 +70,6 @@ Also: 7 merged in [microsoft/TokenEconomizer](https://github.com/microsoft/Token
 | 2026-12-23 | [rickb777/date#42](https://github.com/rickb777/date/pull/42) | Use the local clock time in Date.Time on daylight-saving days |
 | 2026-12-23 | [xlwings/jsondiff#101](https://github.com/xlwings/jsondiff/pull/101) | Write tuples as plain sequences in YamlDumper |
 | 2026-12-23 | [pepperoni21/ollama-rs#427](https://github.com/pepperoni21/ollama-rs/pull/427) | fix(macros): keep description bullets that are not parameter docs |
-| 2026-12-23 | [chardet/chardet#467](https://github.com/chardet/chardet/pull/467) | Ignore a UTF-16/32 PEP 263 coding cookie read as ASCII |
-| 2026-12-22 | [earwig/mwparserfromhell#381](https://github.com/earwig/mwparserfromhell/pull/381) | Treat a double quote as a marker in the C tokenizer |
 <!-- latest-merged:end -->
 
 </details>

@@ -17,7 +17,7 @@
 - **I also build AI products myself:** apps you can talk to, an assistant that answers WhatsApp messages, and a tool that reads invoices.
 - **I come from fintech operations**, so I build for real business problems. Before this I made integrations that saved staff hours every workday.
 
-<p align="center"><img src="assets/stats.svg" width="100%" alt="141 fixes merged upstream, 105 open-source projects, 300+ code reviews given, 13 merged at Microsoft"></p>
+<p align="center"><img src="assets/stats.svg" width="100%" alt="145 fixes merged upstream, 107 open-source projects, 300+ code reviews given, 13 merged at Microsoft"></p>
 
 <p align="center"><img src="assets/activity.svg" width="100%" alt="My GitHub contributions per day over the last 12 weeks"></p>
 
@@ -60,16 +60,16 @@ Also: 7 merged in [microsoft/TokenEconomizer](https://github.com/microsoft/Token
 <!-- latest-merged:start -->
 | Merged | Project | Fix |
 |---|---|---|
+| 2026-12-28 | [remsky/Kokoro-FastAPI#614](https://github.com/remsky/Kokoro-FastAPI/pull/614) | Fix wrong unit names in unit normalization (ml, mm/s, ft/s, cm/h, MV) |
+| 2026-12-28 | [remsky/Kokoro-FastAPI#613](https://github.com/remsky/Kokoro-FastAPI/pull/613) | Keep the number for ohm units in unit normalization |
+| 2026-12-28 | [amplify-education/python-hcl2#373](https://github.com/amplify-education/python-hcl2/pull/373) | fix: honor ~ and [select()] on a block-label path segment |
+| 2026-12-28 | [amplify-education/python-hcl2#372](https://github.com/amplify-education/python-hcl2/pull/372) | fix: compare a block attribute's value in hq select() predicates |
 | 2026-12-27 | [pyscaffold/configupdater#207](https://github.com/pyscaffold/configupdater/pull/207) | Read an indented comment after an option without value as a comment |
 | 2026-12-27 | [pyscaffold/configupdater#206](https://github.com/pyscaffold/configupdater/pull/206) | Keep lines that hold only an inline comment when reading |
 | 2026-12-26 | [feed-rs/feed-rs#336](https://github.com/feed-rs/feed-rs/pull/336) | Convert NPT fractional seconds without f32 rounding |
 | 2026-12-26 | [dprint/jsonc-parser#93](https://github.com/dprint/jsonc-parser/pull/93) | fix: keep hexadecimal numbers past i64 as numbers in serde_json conversion |
 | 2026-12-26 | [dprint/jsonc-parser#94](https://github.com/dprint/jsonc-parser/pull/94) | fix: skip the byte order mark (U+FEFF) as whitespace |
 | 2026-12-24 | [rany2/edge-tts#540](https://github.com/rany2/edge-tts/pull/540) | fix: keep the progress bar moving through text with control characters |
-| 2026-12-23 | [jedib0t/go-pretty#525](https://github.com/jedib0t/go-pretty/pull/525) | table: keep the unfinished row marker aligned after wide characters |
-| 2026-12-23 | [rickb777/date#42](https://github.com/rickb777/date/pull/42) | Use the local clock time in Date.Time on daylight-saving days |
-| 2026-12-23 | [xlwings/jsondiff#101](https://github.com/xlwings/jsondiff/pull/101) | Write tuples as plain sequences in YamlDumper |
-| 2026-12-23 | [pepperoni21/ollama-rs#427](https://github.com/pepperoni21/ollama-rs/pull/427) | fix(macros): keep description bullets that are not parameter docs |
 <!-- latest-merged:end -->
 
 </details>

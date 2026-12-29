@@ -1,11 +1,39 @@
 {
-  "updated": "2026-12-28T11:18:35+00:00",
-  "merged_prs": 141,
-  "projects": 105,
+  "updated": "2026-12-29T10:51:56+00:00",
+  "merged_prs": 145,
+  "projects": 107,
   "reviews": "300+",
   "reviews_count": 309,
   "microsoft": 13,
   "latest_merged": [
+    {
+      "merged_at": "2026-12-28",
+      "repo": "remsky/Kokoro-FastAPI",
+      "number": 614,
+      "title": "Fix wrong unit names in unit normalization (ml, mm/s, ft/s, cm/h, MV)",
+      "url": "https://github.com/remsky/Kokoro-FastAPI/pull/614"
+    },
+    {
+      "merged_at": "2026-12-28",
+      "repo": "remsky/Kokoro-FastAPI",
+      "number": 613,
+      "title": "Keep the number for ohm units in unit normalization",
+      "url": "https://github.com/remsky/Kokoro-FastAPI/pull/613"
+    },
+    {
+      "merged_at": "2026-12-28",
+      "repo": "amplify-education/python-hcl2",
+      "number": 373,
+      "title": "fix: honor ~ and [select()] on a block-label path segment",
+      "url": "https://github.com/amplify-education/python-hcl2/pull/373"
+    },
+    {
+      "merged_at": "2026-12-28",
+      "repo": "amplify-education/python-hcl2",
+      "number": 372,
+      "title": "fix: compare a block attribute's value in hq select() predicates",
+      "url": "https://github.com/amplify-education/python-hcl2/pull/372"
+    },
     {
       "merged_at": "2026-12-27",
       "repo": "pyscaffold/configupdater",
@@ -47,43 +75,11 @@
       "number": 540,
       "title": "fix: keep the progress bar moving through text with control characters",
       "url": "https://github.com/rany2/edge-tts/pull/540"
-    },
-    {
-      "merged_at": "2026-12-23",
-      "repo": "jedib0t/go-pretty",
-      "number": 525,
-      "title": "table: keep the unfinished row marker aligned after wide characters",
-      "url": "https://github.com/jedib0t/go-pretty/pull/525"
-    },
-    {
-      "merged_at": "2026-12-23",
-      "repo": "rickb777/date",
-      "number": 42,
-      "title": "Use the local clock time in Date.Time on daylight-saving days",
-      "url": "https://github.com/rickb777/date/pull/42"
-    },
-    {
-      "merged_at": "2026-12-23",
-      "repo": "xlwings/jsondiff",
-      "number": 101,
-      "title": "Write tuples as plain sequences in YamlDumper",
-      "url": "https://github.com/xlwings/jsondiff/pull/101"
-    },
-    {
-      "merged_at": "2026-12-23",
-      "repo": "pepperoni21/ollama-rs",
-      "number": 427,
-      "title": "fix(macros): keep description bullets that are not parameter docs",
-      "url": "https://github.com/pepperoni21/ollama-rs/pull/427"
     }
   ],
   "contributions": {
-    "total": 1622,
+    "total": 1697,
     "days": [
-      {
-        "date": "2026-10-06",
-        "count": 1
-      },
       {
         "date": "2026-10-07",
         "count": 0
@@ -282,7 +278,7 @@
       },
       {
         "date": "2026-11-25",
-        "count": 33
+        "count": 35
       },
       {
         "date": "2026-11-26",
@@ -414,7 +410,11 @@
       },
       {
         "date": "2026-12-28",
-        "count": 73
+        "count": 132
+      },
+      {
+        "date": "2026-12-29",
+        "count": 15
       }
     ]
   }

@@ -1,11 +1,18 @@
 {
-  "updated": "2026-12-30T10:39:11+00:00",
-  "merged_prs": 147,
+  "updated": "2026-12-31T10:44:23+00:00",
+  "merged_prs": 148,
   "projects": 108,
   "reviews": "300+",
   "reviews_count": 309,
   "microsoft": 13,
   "latest_merged": [
+    {
+      "merged_at": "2026-12-30",
+      "repo": "PyCQA/docformatter",
+      "number": 452,
+      "title": "feat: add --break-on-hyphens and --break-long-words options",
+      "url": "https://github.com/PyCQA/docformatter/pull/452"
+    },
     {
       "merged_at": "2026-12-30",
       "repo": "wanasit/chrono",
@@ -68,22 +75,11 @@
       "number": 336,
       "title": "Convert NPT fractional seconds without f32 rounding",
       "url": "https://github.com/feed-rs/feed-rs/pull/336"
-    },
-    {
-      "merged_at": "2026-12-26",
-      "repo": "dprint/jsonc-parser",
-      "number": 93,
-      "title": "fix: keep hexadecimal numbers past i64 as numbers in serde_json conversion",
-      "url": "https://github.com/dprint/jsonc-parser/pull/93"
     }
   ],
   "contributions": {
-    "total": 1784,
+    "total": 1996,
     "days": [
-      {
-        "date": "2026-10-08",
-        "count": 0
-      },
       {
         "date": "2026-10-09",
         "count": 0
@@ -270,7 +266,7 @@
       },
       {
         "date": "2026-11-24",
-        "count": 33
+        "count": 32
       },
       {
         "date": "2026-11-25",
@@ -406,15 +402,19 @@
       },
       {
         "date": "2026-12-28",
-        "count": 132
+        "count": 140
       },
       {
         "date": "2026-12-29",
-        "count": 59
+        "count": 64
       },
       {
         "date": "2026-12-30",
-        "count": 42
+        "count": 160
+      },
+      {
+        "date": "2026-12-31",
+        "count": 82
       }
     ]
   }
